@@ -1131,7 +1131,7 @@ src="https://www.facebook.com/tr?id=1632121441954497&ev=PageView&noscript=1"
         <input type="text" class="bot-in" id="fuxia-bot-in" placeholder="Escribe tu duda aquí..." maxlength="400" autocomplete="off" aria-label="Mensaje para el asistente" />
         <button type="submit" class="bot-send" id="fuxia-bot-send">Enviar</button>
       </form>
-      <a href="https://wa.me/573235315015?text=Hola%20Ferney%2C%20estuve%20hablando%20con%20el%20Asistente%20IA%20en%20la%20web%20y%20quiero%20asesor%C3%ADa%20directa%20%28bot-web%29"
+      <a href="https://wa.me/573235315015?text=Hola%20FUXIA%2C%20estuve%20hablando%20con%20el%20Asistente%20en%20la%20web%20y%20quiero%20asesor%C3%ADa%20directa%20%28bot-web%29"
          class="bot-wa-handoff" id="fuxia-bot-wa" target="_blank" rel="noopener noreferrer">
         Pasar a WhatsApp Business (+57 323 531 5015) →
       </a>
@@ -1820,7 +1820,7 @@ src="https://www.facebook.com/tr?id=1632121441954497&ev=PageView&noscript=1"
       overlay.addEventListener('click', (e) => { if (e.target === overlay) closePopup(); });
     })();
 
-    // ── ASISTENTE IA ACTIVO EN WEB PÚBLICA (IA gratuita Groq + Pollinations + puente WA Business) ──
+    // ── ASISTENTE COMERCIAL EN WEB PÚBLICA ──
     (function initFuxiaBot() {
       const btn = document.getElementById('fuxia-bot-btn');
       const panel = document.getElementById('fuxia-bot-panel');
@@ -1863,7 +1863,7 @@ src="https://www.facebook.com/tr?id=1632121441954497&ev=PageView&noscript=1"
         appendMsg('user', q);
         const typing = appendMsg('ai', 'Escribiendo...');
         if (waLink) {
-          waLink.href = 'https://wa.me/573235315015?text=' + encodeURIComponent('Hola Ferney, pregunté en el Asistente IA de la web: "' + q.slice(0, 120) + '" y quiero asesoría directa. (bot-web)');
+          waLink.href = 'https://wa.me/573235315015?text=' + encodeURIComponent('Hola FUXIA, consulté en la web: "' + q.slice(0, 120) + '" y quiero asesoría directa. (bot-web)');
         }
         try {
           const r = await fetch('/api/whatsapp', {
@@ -1872,11 +1872,11 @@ src="https://www.facebook.com/tr?id=1632121441954497&ev=PageView&noscript=1"
             body: JSON.stringify({ source: 'web-chat', message: q, history: history.slice(-4) })
           });
           const data = await r.json();
-          const ans = (data && data.reply) ? data.reply : 'Para darte respuesta inmediata personalizada, escríbenos al WhatsApp Business +57 323 531 5015.';
+          const ans = (data && data.reply) ? data.reply : 'Para brindarte atención directa sobre nuestros servicios, escríbenos al WhatsApp Business +57 323 531 5015.';
           typing.textContent = String(ans).replace(/\*/g, '');
           history.push({ role: 'user', content: q }, { role: 'assistant', content: ans });
         } catch {
-          typing.textContent = 'En este momento puedes hablar directo con Ferney en nuestro WhatsApp Business (+57 323 531 5015) 👇';
+          typing.textContent = 'Puedes hablar directo con nuestro equipo en WhatsApp Business (+57 323 531 5015) 👇';
         } finally {
           busy = false;
           sendBtn.disabled = false;
