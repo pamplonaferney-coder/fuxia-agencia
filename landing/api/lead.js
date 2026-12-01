@@ -44,6 +44,8 @@ function isAllowedOrigin(req) {
     const u = new URL(origin);
     const host = u.hostname.toLowerCase();
     return (
+      host === 'fuxia.com.co' ||
+      host.endsWith('.fuxia.com.co') ||
       host === 'fuxia-landing.vercel.app' ||
       host.endsWith('.vercel.app') && host.startsWith('fuxia-landing') ||
       host === 'localhost' ||

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fuxia-landing.vercel.app/sitemap.xml
+Sitemap: https://fuxia.com.co/sitemap.xml

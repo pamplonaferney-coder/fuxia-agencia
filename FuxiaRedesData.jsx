@@ -11,7 +11,7 @@ export const FUXIA_BIOS = [
 Campañas bien estructuradas que sí traen clientes 🚀
 Estrategia + Contenido + Meta Ads medidos (sin contratos largos)
 📍 Medellín · Diagnóstico gratis 15 min 👇
-https://fuxia-landing.vercel.app`
+https://fuxia.com.co`
   },
   {
     red: "TikTok",
@@ -19,19 +19,19 @@ https://fuxia-landing.vercel.app`
     txt: `Marketing digital y campañas bien estructuradas en Medellín 🚀
 Deja de quemar plata en "Promocionar publicación"
 👇 Comenta SISTEMA o agenda 15 min gratis:
-https://fuxia-landing.vercel.app`
+https://fuxia.com.co`
   },
   {
     red: "Threads",
     handle: "@fuxia_oficial",
     txt: `Marketing digital y campañas bien estructuradas en Medellín.
 Menos likes vacíos, más Meta Ads medidos y clientes reales.
-Diagnóstico gratis (15 min): https://fuxia-landing.vercel.app`
+Diagnóstico gratis (15 min): https://fuxia.com.co`
   },
   {
     red: "Facebook",
     handle: "FUXIA Marketing",
-    txt: `Agencia de marketing digital en Medellín especializada en campañas bien estructuradas en Meta Ads, contenido estratégico, landing pages y Google Maps para negocios locales. Diagnóstico gratis de 15 min · WA +57 323 531 5015 · https://fuxia-landing.vercel.app`
+    txt: `Agencia de marketing digital en Medellín especializada en campañas bien estructuradas en Meta Ads, contenido estratégico, landing pages y Google Maps para negocios locales. Diagnóstico gratis de 15 min · WA +57 323 531 5015 · https://fuxia.com.co`
   }
 ];
 
@@ -235,7 +235,7 @@ Solo con eso filtrás curiosos y cerrás el doble.`
 Por eso en FUXIA no vendemos contratos de 12 meses ni "posts por cumplir".
 Y si querés probar sin riesgo, arrancás con el Combo Presencia ($550.000: Links Pro + Google Maps), 100% abonable en 30 días.
 
-Diagnóstico gratis de 15 min: fuxia-landing.vercel.app`
+Diagnóstico gratis de 15 min: fuxia.com.co`
   },
   {
     id: "fx-th-6",
@@ -336,7 +336,7 @@ En FUXIA montamos el sistema completo para negocios de productos, servicios y al
 ✅ Orden y seguimiento en WhatsApp
 
 👇 Toca el botón de WhatsApp o escríbenos al +57 323 531 5015 para tu diagnóstico gratis de 15 minutos (sin compromiso).
-🌐 https://fuxia-landing.vercel.app`
+🌐 https://fuxia.com.co`
   },
   {
     id: "fx-fb-2",
@@ -371,7 +371,7 @@ Así estructuramos campañas de marketing digital para negocios locales en Medel
 💡 ¿Quieres probar sin miedo? Empieza con el Combo Presencia ($550.000: Links Pro + Posicionamiento Google Maps), 100% abonable si en 30 días pasas a Arranque o Crecimiento.
 
 📲 Escríbenos directo al +57 323 531 5015
-🌐 https://fuxia-landing.vercel.app`
+🌐 https://fuxia.com.co`
   },
   {
     id: "fx-fb-4",
@@ -422,7 +422,7 @@ Con el Combo Presencia ($550.000 COP) dejamos listo:
 ✅ KATOBO: +8 horas/semana recuperadas ordenando su flujo comercial.
 
 Sin contratos de 12 meses y con garantía de 20 días.
-Agenda tu diagnóstico gratis de 15 min: +57 323 531 5015 · https://fuxia-landing.vercel.app`
+Agenda tu diagnóstico gratis de 15 min: +57 323 531 5015 · https://fuxia.com.co`
   },
 
   // ─── INSTAGRAM (RESUMEN OPERATIVO S1–S2) ───
@@ -665,7 +665,7 @@ Estructuramos tus campañas de marketing digital en 4 pasos claros:
 
 ¿Querés probar sin miedo? Empezá con el Combo Presencia ($550.000: Links Pro + Google Maps), 100% abonable si en 30 días pasás a Arranque o Crecimiento.
 
-Escribime SISTEMA al DM o tocá el link en bio (fuxia-landing.vercel.app).
+Escribime SISTEMA al DM o tocá el link en bio (fuxia.com.co).
 📍 Medellín · @fuxia_oficial · WA +57 323 531 5015
 #fuxia #marketingdigitalmedellin #metaads #campanasdigitales #emprendedoresmedellin`
     },
@@ -698,7 +698,7 @@ Escribime SISTEMA al DM y revisamos tus números y campañas en 15 min gratis.
   - Sticker CAJA DE PREGUNTAS — Pregunta exacta: "¿Qué te está frenando hoy para lanzar campañas que sí traigan clientes?"
 • Story 2 (Dia6_Sabado_Stories_QA\\story_02.png):
   - Texto arriba: "¿Quieres empezar sin riesgo? Combo Presencia $550.000 (Links Pro + Google Maps), 100% abonable en 30 días 👇"
-  - Sticker ENLACE: https://fuxia-landing.vercel.app (texto botón: "Ver Combo $550k")`
+  - Sticker ENLACE: https://fuxia.com.co (texto botón: "Ver Combo $550k")`
     },
     { red: "TikTok", accion: "Mismo video MP4 limpio + texto '¿BOTANDO PLATA EN EL BOTÓN PROMOCIONAR? 💸'", refId: "fx-tt-3" },
     {
@@ -873,7 +873,7 @@ Si tu ficha está vacía, sin fotos ni reseñas activas, ese cliente se va direc
 Empezá sin miedo con el Combo Presencia ($550.000: Links Pro + Posicionamiento Google Maps) — 100% abonable si en 30 días pasás a Arranque o Crecimiento.
 
 Escribime COMBO al DM o al +57 323 531 5015.
-📍 Medellín · @fuxia_oficial · fuxia-landing.vercel.app
+📍 Medellín · @fuxia_oficial · fuxia.com.co
 #googlemaps #marketinglocal #medellin #linkspro #fuxia`
     },
     { red: "Facebook", accion: "Subir las 6 láminas como álbum nativo con enlace directo Combo Presencia", refId: "fx-fb-5" },
@@ -906,7 +906,7 @@ Sin contratos de 12 meses y con garantía de 20 días. Comentá SISTEMA o escrib
   - Sticker CAJA DE PREGUNTAS — Pregunta exacta: "¿Qué duda tienes antes de lanzar campañas para tu negocio?"
 • Story 2 (Dia13_Sabado_Stories_QA\\story_02.png):
   - Texto arriba: "La próxima semana encendemos nuestra campaña y abrimos nuevos cupos de diagnóstico gratis 👇"
-  - Sticker ENLACE: https://fuxia-landing.vercel.app (texto botón: "Reservar 15 min gratis")`
+  - Sticker ENLACE: https://fuxia.com.co (texto botón: "Reservar 15 min gratis")`
     },
     { red: "TikTok", accion: "Mismo video MP4 limpio + texto 'NO ES SUERTE, ES CAMPAÑA BIEN ESTRUCTURADA 📈'", refId: "fx-tt-6" },
     { red: "Facebook", accion: "Subir mismo Reel en Página FUXIA con botón contacto y garantía 20 días", refId: "fx-fb-6" },
@@ -919,7 +919,7 @@ Sin contratos de 12 meses y con garantía de 20 días. Comentá SISTEMA o escrib
       copy: `[CHECKLIST PRE-PAUTA DÍA 14]
 1. Revisar Tablero (#tablero): leads / conversaciones / llamadas vs meta 20/10/2 y exportar respaldo JSON.
 2. En Meta Ads Manager verificar tamaño de "IG @fuxia_oficial | Interacción 30d":
-   • Si tiene <500 personas -> agregar en el mismo conjunto: IG 90d + Video Views 50% (S1-S2) + Página FB + Visitantes fuxia-landing.vercel.app.
+   • Si tiene <500 personas -> agregar en el mismo conjunto: IG 90d + Video Views 50% (S1-S2) + Página FB + Visitantes fuxia.com.co.
 3. Dejar lista Campaña 1 con 2 anuncios ganadores (1A + 1B) + reserva #3 (Día 12) y mensaje precargado 3 opciones:
    "Hola FUXIA, quiero mi diagnóstico gratis de 15 min. Mi prioridad hoy es: 1) Lanzar campañas en Meta Ads · 2) Mejorar oferta y contenido · 3) Combo Presencia $550k abonable."`
     },
@@ -1028,16 +1028,16 @@ export function getPublicacionesDia(idx, titulo) {
     { red: "Threads", accion: `Tip accionable en 1 minuto relacionado con ${tema}`, copy: `[POST THREADS]\nTip que puedes aplicar hoy en 5 minutos (${tema}): revisa tus anuncios activos y pausa cualquier creativo que lleve 6+ días con CPL por encima de tu meta.` }
   ];
   if (dow === 4) return [
-    { red: "Instagram", accion: `Carrusel / Post de oferta (Combo Presencia $550k abonable o Campañas 4 pasos)`, copy: `[CAPTION OFERTA IG]\nSin contratos de 12 meses ni paquetes de posts por cumplir.\nEmpieza sin riesgo con el Combo Presencia ($550.000: Links Pro + Google Maps, 100% abonable en 30 días) o monta tus campañas completas (50/50).\nEscribime COMBO o SISTEMA al DM · https://fuxia-landing.vercel.app` },
+    { red: "Instagram", accion: `Carrusel / Post de oferta (Combo Presencia $550k abonable o Campañas 4 pasos)`, copy: `[CAPTION OFERTA IG]\nSin contratos de 12 meses ni paquetes de posts por cumplir.\nEmpieza sin riesgo con el Combo Presencia ($550.000: Links Pro + Google Maps, 100% abonable en 30 días) o monta tus campañas completas (50/50).\nEscribime COMBO o SISTEMA al DM · https://fuxia.com.co` },
     { red: "Facebook", accion: `Mismo post de oferta con botón directo de contacto`, copy: `[POST OFERTA FACEBOOK]\nCombo Presencia ($550.000 abonable) o Campañas de Marketing Digital bien estructuradas en Medellín.\n📲 Pide tu diagnóstico gratis de 15 min: https://wa.me/573235315015` },
-    { red: "Threads", accion: `Post de oferta transparente (sin contratos de 12 meses + garantía 20 días)`, copy: `[POST THREADS]\nSi quieres probar nuestro trabajo sin arriesgar $1.5M de entrada: Combo Presencia ($550k: Links Pro + Google Maps), 100% abonable si en 30 días pasas al plan completo. Info en fuxia-landing.vercel.app.` },
+    { red: "Threads", accion: `Post de oferta transparente (sin contratos de 12 meses + garantía 20 días)`, copy: `[POST THREADS]\nSi quieres probar nuestro trabajo sin arriesgar $1.5M de entrada: Combo Presencia ($550k: Links Pro + Google Maps), 100% abonable si en 30 días pasas al plan completo. Info en fuxia.com.co.` },
     { red: "TikTok", accion: `Responder comentarios del jueves y llevar prospectos a DM/contacto`, copy: `Responder todos los comentarios de AUDITORÍA/SISTEMA enviando al DM o enlace de perfil.` }
   ];
   if (dow === 5) return [
     {
       red: "Instagram",
       accion: `Reel de objeción o caso real (${tema}) + 2 Stories Q&A con caja de preguntas`,
-      copy: `[CAPTION REEL IG]\n${tema} — resultados reales en Medellín (DB Digital 3 clientes calificados mes 1 · KATOBO +8 h/sem).\nEscribime SISTEMA al DM para tu diagnóstico gratis de 15 min.\n\n[2 STORIES Q&A — SÁBADO]\n• Story 1: Sticker CAJA DE PREGUNTAS -> "¿Qué duda tienes sobre campañas en Meta Ads, contenido o Google Maps?"\n• Story 2: Enlace a https://fuxia-landing.vercel.app (Botón: "Ver planes y Combo $550k")`
+      copy: `[CAPTION REEL IG]\n${tema} — resultados reales en Medellín (DB Digital 3 clientes calificados mes 1 · KATOBO +8 h/sem).\nEscribime SISTEMA al DM para tu diagnóstico gratis de 15 min.\n\n[2 STORIES Q&A — SÁBADO]\n• Story 1: Sticker CAJA DE PREGUNTAS -> "¿Qué duda tienes sobre campañas en Meta Ads, contenido o Google Maps?"\n• Story 2: Enlace a https://fuxia.com.co (Botón: "Ver planes y Combo $550k")`
     },
     { red: "TikTok", accion: `Mismo Reel limpio enfocado en resultados reales y retorno en caja`, copy: `[CAPTION TIKTOK]\nCasos reales en Medellín (${tema}). Comentá SISTEMA para revisar tus campañas en 15 min gratis.` },
     { red: "Facebook", accion: `Subir mismo Reel + compartir Q&A en Facebook Stories`, copy: `[CAPTION FACEBOOK]\n${tema} · Sin contratos largos y con garantía de 20 días. 📲 Contacto +57 323 531 5015.` },
@@ -1122,7 +1122,7 @@ export const FERNEY_BIOS = [
 Ex-comercial Claro·Oppo·Tigo·Xiaomi · Fundador @fuxia_oficial
 Ayudo a negocios en Medellín a crecer con campañas bien estructuradas 🚀
 Estrategia + Creativos + Meta Ads medidos sin humo 👇
-https://fuxia-landing.vercel.app`
+https://fuxia.com.co`
   },
   {
     red: "LinkedIn",
@@ -1135,7 +1135,7 @@ Después de años en la trinchera comercial con marcas como Claro, Oppo, Tigo, R
 
 Hoy lidero FUXIA Marketing en Medellín, donde ayudamos a negocios de productos, servicios y alimentos a construir campañas medibles de captación (oferta clara + creativos estratégicos + Meta Ads en Ads Manager + Google Maps), sin contratos de 12 meses.
 
-Si quieres revisar gratis en 15 minutos tus campañas y estrategia digital, escríbeme por mensaje directo o agenda en https://fuxia-landing.vercel.app.`
+Si quieres revisar gratis en 15 minutos tus campañas y estrategia digital, escríbeme por mensaje directo o agenda en https://fuxia.com.co.`
   },
   {
     red: "Threads",
@@ -1147,7 +1147,7 @@ Documentando lo que sí funciona (y lo que no) sin vender humo.`
   {
     red: "Facebook",
     handle: "Ferney Pamplona",
-    txt: `Fundador de FUXIA Marketing en Medellín 🚀 Ayudo a dueños de negocios locales a dejar de quemar plata en el botón Promocionar y montar campañas de marketing digital bien estructuradas que sí traen clientes. https://fuxia-landing.vercel.app`
+    txt: `Fundador de FUXIA Marketing en Medellín 🚀 Ayudo a dueños de negocios locales a dejar de quemar plata en el botón Promocionar y montar campañas de marketing digital bien estructuradas que sí traen clientes. https://fuxia.com.co`
   }
 ];
 

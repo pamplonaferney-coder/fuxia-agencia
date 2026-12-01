@@ -85,8 +85,8 @@ src="https://www.facebook.com/tr?id=1632121441954497&ev=PageView&noscript=1"
 <script>
 ${bundleCode}
 </script>
-<div id="fx-footer">© 2026 FUXIA · Medellín · WA +57 323 531 5015 · Ley 1581 de 2012 · Pixel de Meta solo si aceptas<br /><a href="https://fuxia-landing.vercel.app/politica-datos.html">Tratamiento de datos</a> · <a href="https://fuxia-landing.vercel.app/politica-cookies.html">Cookies</a> · <a href="https://fuxia-landing.vercel.app/terminos.html">Términos</a></div>
-<div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies"><div><strong>🍪 Cookies + Pixel de Meta.</strong> El Pixel solo se activa si aceptas. <a href="https://fuxia-landing.vercel.app/politica-cookies.html">Ver política</a>.</div><div class="ck-btns"><button id="ck-accept" type="button">Aceptar todo</button><button id="ck-reject" type="button">Solo necesarias</button></div></div>
+<div id="fx-footer">© 2026 FUXIA · Medellín · WA +57 323 531 5015 · Ley 1581 de 2012 · Pixel de Meta solo si aceptas<br /><a href="https://fuxia.com.co/politica-datos.html">Tratamiento de datos</a> · <a href="https://fuxia.com.co/politica-cookies.html">Cookies</a> · <a href="https://fuxia.com.co/terminos.html">Términos</a></div>
+<div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies"><div><strong>🍪 Cookies + Pixel de Meta.</strong> El Pixel solo se activa si aceptas. <a href="https://fuxia.com.co/politica-cookies.html">Ver política</a>.</div><div class="ck-btns"><button id="ck-accept" type="button">Aceptar todo</button><button id="ck-reject" type="button">Solo necesarias</button></div></div>
 <button id="ck-float" type="button" aria-label="Configurar cookies" title="Configurar cookies">🍪</button>
 <script>(function(){var K='fuxia_cookie_consent',b=document.getElementById('cookie-banner'),f=document.getElementById('ck-float');function g(){try{return localStorage.getItem(K);}catch(e){return null;}}function s(v){try{localStorage.setItem(K,v);}catch(e){}}function show(){b.classList.add('show');f.classList.remove('show');}function hide(){b.classList.remove('show');if(g())f.classList.add('show');}var force=/[?#&]cookies/.test(location.search+location.hash);setTimeout(function(){if(!g()||force)show();else if(g())f.classList.add('show');},700);document.getElementById('ck-accept').addEventListener('click',function(){s('accepted');hide();if(window.FuxiaPixelLoad)window.FuxiaPixelLoad();});document.getElementById('ck-reject').addEventListener('click',function(){s('rejected');hide();});f.addEventListener('click',show);})();</script>
 </body>
@@ -131,6 +131,8 @@ if (day11Btn) day11Btn.click();
 await new Promise((r) => setTimeout(r, 40));
 const day11Text = root.textContent;
 
+const estText = await clickTab('Estrategia & 7Ps');
+const icpText = await clickTab('Prospección ICP');
 const redesText = await clickTab('Redes FUXIA');
 const personalText = await clickTab('Marca Personal');
 const tabText = await clickTab('Tablero');
@@ -165,9 +167,11 @@ const checks = {
   hasPersonal4: personalText.includes('@ferneypamplona') && personalText.includes('LinkedIn') && personalText.includes('Ver texto / preguntas / guion exacto'),
   hasPersonalCheckWorked: afterCheck.includes('(1/'),
   hasTableroUpgrades: tabText.includes('Exportar respaldo JSON') && tabText.includes('Importar respaldo JSON') && tabText.includes('Seguimiento hoy'),
-  hasCampNative: campText.includes('PÚBLICOS NATIVOS META'),
+  hasStrategy7Ps: estText.includes('Matriz FODA') && estText.includes('Arquitectura 7Ps') && estText.includes('Control de Versiones'),
+  hasProspectingIcp: icpText.includes('Equal Salud y Belleza') && icpText.includes('Calculadora Automática de Puntaje ICP'),
+  hasCampNative: campText.includes('PÚBLICOS NATIVOS META') && campText.includes('Sin Audience Network'),
   hasWa: waText.includes('DMs QUE TÚ ENVÍAS') && waText.includes('DMs / WHATSAPP QUE TE LLEGAN'),
-  hasKpi: kpiText.includes('Pauta acumulada'),
+  hasKpi: kpiText.includes('Pauta acumulada') && kpiText.includes('Motor Automatizado de Asignación') && kpiText.includes('Objetivos SMART'),
   movilDeleted: !fs.existsSync(LEGACY_MOVIL),
   previewDeleted: !fs.existsSync(LEGACY_PREVIEW),
 };

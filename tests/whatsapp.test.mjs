@@ -306,7 +306,7 @@ test('books Google Calendar appointments strictly Mon-Fri 2:00-3:00 PM with emai
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '40.0.0.1' },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '40.0.0.1' },
         body: { source: 'web-chat', sessionId: 'sess_cal_1', message: 'Hola, quiero programar una cita en Google Calendar' }
       },
       step1
@@ -320,7 +320,7 @@ test('books Google Calendar appointments strictly Mon-Fri 2:00-3:00 PM with emai
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '40.0.0.1' },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '40.0.0.1' },
         body: { source: 'web-chat', sessionId: 'sess_cal_1', message: '¿Se puede el sábado a las 2:00 pm?' }
       },
       stepWeekend
@@ -332,7 +332,7 @@ test('books Google Calendar appointments strictly Mon-Fri 2:00-3:00 PM with emai
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '40.0.0.1' },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '40.0.0.1' },
         body: { source: 'web-chat', sessionId: 'sess_cal_1', message: 'Entonces el miércoles 2027-06-09 a las 4:00 pm' }
       },
       stepBadHour
@@ -344,7 +344,7 @@ test('books Google Calendar appointments strictly Mon-Fri 2:00-3:00 PM with emai
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '40.0.0.1' },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '40.0.0.1' },
         body: { source: 'web-chat', sessionId: 'sess_cal_1', message: 'Listo, a las 2:30 pm por favor, soy Laura Gómez' }
       },
       stepAskEmail
@@ -357,7 +357,7 @@ test('books Google Calendar appointments strictly Mon-Fri 2:00-3:00 PM with emai
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '40.0.0.1' },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '40.0.0.1' },
         body: { source: 'web-chat', sessionId: 'sess_cal_1', message: 'Mi correo es laura@cafearoma.co' }
       },
       stepBusy
@@ -368,7 +368,7 @@ test('books Google Calendar appointments strictly Mon-Fri 2:00-3:00 PM with emai
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '40.0.0.1' },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '40.0.0.1' },
         body: { source: 'web-chat', sessionId: 'sess_cal_1', message: '2027-06-09 a las 14:30' }
       },
       stepBooked
@@ -562,7 +562,7 @@ test('strictly blocks code, tech stack, prompt injection, and personal info quer
       await handler(
         {
           method: 'POST',
-          headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '30.0.0.1' },
+          headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '30.0.0.1' },
           body: { source: 'web-chat', message: q }
         },
         r
@@ -610,7 +610,7 @@ test('handles web-chat channel live on public landing with origin check, history
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '20.0.0.2' },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '20.0.0.2' },
         body: { source: 'web-chat', message: 'a' }
       },
       badMsg
@@ -633,7 +633,7 @@ test('handles web-chat channel live on public landing with origin check, history
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '20.0.0.3' },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '20.0.0.3' },
         body: {
           source: 'web-chat',
           sessionId: 'web_s_3',
@@ -657,7 +657,7 @@ test('handles web-chat channel live on public landing with origin check, history
       await handler(
         {
           method: 'POST',
-          headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': rlIp },
+          headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': rlIp },
           body: { source: 'web-chat', sessionId: 'rl_' + i, message: 'pregunta ' + i }
         },
         r
@@ -668,7 +668,7 @@ test('handles web-chat channel live on public landing with origin check, history
     await handler(
       {
         method: 'POST',
-        headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': rlIp },
+        headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': rlIp },
         body: { source: 'web-chat', message: 'extra' }
       },
       blocked

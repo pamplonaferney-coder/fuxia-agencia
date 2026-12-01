@@ -55,7 +55,7 @@ test('returns silent 200 when honeypot field is filled', async () => {
   const res = createRes();
   await handler({
     method: 'POST',
-    headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '10.0.0.3' },
+    headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '10.0.0.3' },
     body: JSON.stringify({ empresa: 'BotCorp', nombre: 'Bot', negocio: 'Spam', whatsapp: '3001234567', servicio: 'Combo' })
   }, res);
   assert.equal(res.out.statusCode, 200);
@@ -66,7 +66,7 @@ test('returns 400 when whatsapp or required fields are invalid', async () => {
   const res = createRes();
   await handler({
     method: 'POST',
-    headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '10.0.0.4' },
+    headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '10.0.0.4' },
     body: { nombre: 'Ana', negocio: 'Cafe', whatsapp: '123', servicio: 'Combo' }
   }, res);
   assert.equal(res.out.statusCode, 400);
@@ -82,7 +82,7 @@ test('accepts valid lead without Telegram credentials (notified: false)', async 
     const res = createRes();
     await handler({
       method: 'POST',
-      headers: { origin: 'https://fuxia-landing.vercel.app', 'x-forwarded-for': '10.0.0.5' },
+      headers: { origin: 'https://fuxia.com.co', 'x-forwarded-for': '10.0.0.5' },
       body: { nombre: 'Carlos', negocio: 'Estetica', whatsapp: '300 555 1234', servicio: 'Combo Presencia' }
     }, res);
     assert.equal(res.out.statusCode, 200);
@@ -104,7 +104,7 @@ test('notifies Telegram on valid lead and handles Telegram HTTP errors safely', 
     const resOk = createRes();
     await handler({
       method: 'POST',
-      headers: { origin: 'https://fuxia.co', 'x-forwarded-for': '10.0.0.6' },
+      headers: { origin: 'https://www.fuxia.com.co', 'x-forwarded-for': '10.0.0.6' },
       body: { nombre: 'Laura <3', negocio: 'Repostería & Café', whatsapp: '3109876543', servicio: 'Crecimiento' }
     }, resOk);
     assert.equal(resOk.out.statusCode, 200);

@@ -1,4 +1,114 @@
 {
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/blog/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminos.html",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/terminos.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-datos.html",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/politica-datos.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-cookies.html",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/politica-cookies.html",
+      "permanent": true
+    },
+    {
+      "source": "/gracias.html",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/gracias.html",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/robots.txt",
+      "has": [{ "type": "host", "value": "www.fuxia.com.co" }],
+      "destination": "https://fuxia.com.co/robots.txt",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/blog/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminos.html",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/terminos.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-datos.html",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/politica-datos.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-cookies.html",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/politica-cookies.html",
+      "permanent": true
+    },
+    {
+      "source": "/gracias.html",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/gracias.html",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/robots.txt",
+      "has": [{ "type": "host", "value": "fuxia-landing.vercel.app" }],
+      "destination": "https://fuxia.com.co/robots.txt",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

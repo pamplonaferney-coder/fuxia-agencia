@@ -15,6 +15,18 @@ import {
   getFpPublicacionesDia,
   getFpDmGuiaDia
 } from "./FuxiaRedesData.jsx";
+import {
+  POSICIONAMIENTO_FUXIA,
+  COMPETIDORES_BENCHMARK,
+  PATRONES_META_AD_LIBRARY,
+  FODA_FUXIA,
+  RUTAS_DECISION,
+  MIX_7PS,
+  VERSIONES_ESTRATEGIA_INIT,
+  PROSPECTOS_SALUD_MEDELLIN,
+  computeCustomProspect,
+  computeBudgetAndSmartStatus
+} from "./FuxiaStrategyData.jsx";
 
 // ═══════════════════════════════════════════════════════════════════
 // FUXIA MARKETING × FERNEY — SISTEMA UNIFICADO (MÓVIL + PC)
@@ -199,67 +211,74 @@ CAPTION DÍA 16:
 1. Diagnóstico gratis (15 min) 2. Estrategia (48 h) 3. Implementación (2-4 semanas) 4. Reporte.
 Sin contratos de 12 meses. Sin letra chica. DM. 📍 Medellín · @fuxia_oficial` },
 
-camp1: { t: "Campaña 1 — Retargeting nativo Meta (d16-30, $150k)", txt:
-`Ads Manager → Crear → Objetivo Interacción → "FUXIA | Retargeting | D16-30 | Mensajes". Sin Advantage+ presupuesto, sin A/B.
+camp1: { t: "Campaña C1 — Ventas · Conversiones Web Pixel (SIN Audience Network)", txt:
+`Ads Manager → Crear → Objetivo Ventas / Clientes potenciales (Sitio Web) → "FUXIA | C1 Ventas | Conversiones Web Pixel (Sin Audience Network)". Sin Advantage+ presupuesto, sin A/B.
 
-CONJUNTO "Caliente | Campañas": Conversión Mensajes → WhatsApp (canal de contacto directo). $10.000/día. Medellín +25 km, 25-50, todos.
-PÚBLICOS NATIVOS META (base principal, no dependen del banner de cookies/Pixel):
-- Interactuaron IG @fuxia_oficial 30d + interactuaron IG @ferneypamplona 30d + vieron 50%+ reels 30d.
-- Complemento: visitantes web 30d (solo quienes aceptaron cookies).
-Ubicaciones Advantage+. ARRANCAR CON 2 ANUNCIOS GANADORES DEL ORGÁNICO (no diluir $10k/día en 3; rotar el 3º si hay volumen):
-1A Reel caso real + método (A · Día 13): "Por qué unas campañas traen clientes y otras solo likes. Casos reales en Medellín (DB Digital y KATOBO)." Titular: Diagnóstico gratis.
-1B Carrusel Antes/Después o 3 Señales (B): "Botón Promocionar vs. Campaña bien estructurada en Meta Ads. Dejá de quemar presupuesto." Titular: ¿Tu pauta trae ventas?
-1C (reserva) Carrusel Google Maps + Combo $550k (Día 12): "Aparecé primero en Google Maps + Links Pro ($550k abonable)." Titular: Combo Presencia $550k.
-Botón: Enviar mensaje. URL: https://wa.me/${WA_NUM}?text=Hola,%20quiero%20el%20diagnostico
+CONJUNTO "Medellin Salud y Negocios | Pixel Lead | Solo IG+FB": Conversión en Sitio Web (https://fuxia.com.co) con Píxel 1632121441954497 (eventos Lead / Contact). Presupuesto base: $8.000–$10.000 COP/día (60% del presupuesto). Medellín +20 km (Poblado, Laureles, Envigado, Sabaneta), 26–55 años.
 
-D16-21 NO TOCAR (responder <1h, anotar). D21: comparar costo/conversación, ganador +30%, pausar el perdedor.` },
+REGLA CRÍTICA DE UBICACIONES (CERO CLICS BASURA):
+- Ubicaciones MANUALES obligatorias → DESMARCAR 100% Audience Network y Messenger.
+- Dejar SOLO Instagram + Facebook (Feeds, Stories y Reels).
 
-camp2: { t: "Campaña 2 — Frío controlado enero (d31-45, $150k)", txt:
-`Misma estructura. "FUXIA | Frío | D31-45 | Mensajes". $10.000/día.
-Ángulo enero: "Arrancá el año con campañas de marketing digital bien estructuradas que traigan clientes todas las semanas."
+PÚBLICOS NATIVOS META + RETARGETING LPV:
+- Interactuaron IG @fuxia_oficial 60d + IG @ferneypamplona 60d + vieron 50%+ Reels Pixar + Visitantes reales LPV 30d de Campaña C2.
+- Complemento frío calificado: intereses salud privada, odontología, estética y dueños de negocio en Medellín.
 
-PÚBLICO: Medellín +25 km, 25-50. Intereses (O): dueños de pequeños negocios, emprendimiento, publicidad en redes sociales, marketing digital, comercio electrónico.
-EXCLUIR: retargeting (IG/video/web) + seguidores.
+ARRANCAR CON 2 ANUNCIOS PIXAR GANADORES (3º en reserva):
+1A Anuncio_C1_Ventas_1A_Pixar_Sistema_20Dias.mp4 (Semana 3): "12 diseños bonitos al mes NO llenan la agenda de tu consultorio ni de tu negocio en Medellín... Sistema en 20 días garantizados desde $750k/mes o puente $550k abonable." CTA: Más información.
+1B Dia18_Jueves_Reel_Pixar_Presupuesto_y_CPL.mp4 (o Reel Día 13 Caso Real): lectura clara de CPL y casos reales (DB Digital y KATOBO).
+1C (reserva) Carrusel Dia16_Martes_Carrusel_AgenciaLikes_vs_Fuxia (6 láminas comparativas).
+URL con medición: https://fuxia.com.co/?utm_source=meta&utm_medium=cpc&utm_campaign=c1_ventas_pixel` },
 
-ARRANCAR CON 2 ANUNCIOS (1 dolor de pauta + 1 prueba real; reservar el 3º para rotar):
-2A "Pasó diciembre y bajaron las ventas: 3 errores que te hacen quemar presupuesto en Meta Ads." Titular: Campañas que sí venden.
-2B "Caso real + método FUXIA: estrategia, creativos y Meta Ads medidos en Medellín." Titular: Casos reales.
-2C (reserva) "Combo Presencia $550k abonable o 5 cupos de diagnóstico gratis." Titular: Diagnóstico 15 min.
+camp2: { t: "Campaña C2 — Tráfico · Visitas Página de Destino LPV (SIN Audience Network)", txt:
+`Ads Manager → Crear → Objetivo Tráfico → "FUXIA | C2 Trafico | Visitas Web LPV (Sin Audience Network)". Presupuesto base: $5.000–$6.000 COP/día (40% del presupuesto).
 
-D31-36 NO TOCAR. D37: pausar el peor; ganador +30% SOLO si CPA < $10.000; si todo > $15.000, pausar C2 y reforzar C1.
-D45 DECISIÓN: ¿escalar ganadora +20%? ¿cambiar creativos? ¿pausar y esperar mes 2?` },
+OBJETIVO DE RENDIMIENTO OBLIGATORIO:
+- Seleccionar "Maximizar el número de visitas a la página de destino (Landing Page Views — LPV)" (PROHIBIDO optimizar a Clics en el enlace).
+- Ubicaciones MANUALES → DESMARCAR 100% Audience Network y Messenger (solo Instagram y Facebook).
 
-plantillas: { t: "Plantillas copy-paste Ads Manager", txt:
-`CAMPAÑA: Interacción · FUXIA Marketing | [Retargeting/Frío] | Mensajes · $10.000/día · Destino contacto: WhatsApp.
-RETARGETING (priorizar nativos Meta por consentimiento de cookies): Medellín +25 km, 25-50, todos. O: IG Fuxia 30d + IG Ferney 30d + video 50% 30d (+ web 30d como extra).
-FRÍO: igual geo/edad. O: dueños de pequeños negocios, emprendimiento, marketing digital, publicidad en redes sociales, comercio electrónico. Excluir retargeting + seguidores.
+PÚBLICO: Medellín +20 km (Poblado, Laureles, Envigado, Sabaneta), 26–55 años (salud privada, odontología, estética, comercio y servicios locales). Excluir compradores actuales.
 
-COPIES (texto/titular/descripción/botón — usar 2 activos por conjunto con $10k/día):
-1A "Por qué unas campañas traen clientes y otras solo likes…" / Diagnóstico gratis / Marketing digital y Meta Ads en Medellín / Enviar mensaje
-1B "Botón Promocionar vs. campaña bien estructurada…" / ¿Tu pauta trae ventas? / Auditoría gratis en 15 min / Enviar mensaje
-1C "Aparecé en Google Maps + Links Pro ($550k abonable)…" / Combo Presencia $550k / 100% abonable en 30 días / Enviar mensaje
-2A "Pasó diciembre y bajaron las ventas: 3 errores en Meta Ads…" / Campañas que sí venden / Diagnóstico gratis · Medellín / Enviar mensaje
-2B "Caso real: estrategia, creativos y anuncios medidos…" / Casos reales / Sin contratos de 12 meses / Enviar mensaje
-2C "5 cupos de diagnóstico gratis para tus campañas…" / Diagnóstico 15 min / Sin compromiso · Medellín / Enviar mensaje
-URL base: https://wa.me/${WA_NUM}` },
+ANUNCIOS ACTIVOS:
+2A Anuncio_C2_VisitasWeb_2A_Pixar_Sin_AudienceNetwork.mp4: "La fuga oculta (Audience Network) que se traga el 70% de tu presupuesto en clics accidentales... Auditoría en vivo 15 min." CTA: Más información.
+2B Carrusel Dia12_Viernes_Carrusel_GoogleMaps_Combo ($550.000 COP · 100% abonable en 30 días).
+URL con medición: https://fuxia.com.co/?utm_source=meta&utm_medium=cpc&utm_campaign=c2_trafico_lpv
 
-checklist16: { t: "Checklist lanzamiento (día 16)", txt:
-`[ ] WhatsApp Business de FUXIA funcionando + link wa.me probado
-[ ] Públicos nativos Meta (IG Fuxia + IG Ferney + video 50%) con 100+ personas (no depender solo del Pixel por opt-in de cookies)
-[ ] Pixel disparando eventos en la landing (probado aceptando cookies en incógnito)
-[ ] 2 creativos ganadores subidos (A y B; C en reserva) + textos del documento
-[ ] Página FB vinculada + método de pago activo
-[ ] $10.000/día definidos, campaña en Borrador
-[ ] Landing con propuesta de marketing y CTA a WhatsApp
-Todo listo → PUBLICAR.` },
+META SMART DE C2: Ratio Clic→LPV >= 75% y Costo por LPV <= $950 COP para llenar a diario la audiencia de C1.` },
 
-reglas: { t: "6 reglas que no se rompen", txt:
-`1. NUNCA "Promocionar publicación". Siempre Ads Manager.
-2. NO tocar la campaña los primeros 6 días (aprendizaje).
-3. WhatsApp respondido en MENOS DE 1 HORA. La velocidad ES el servicio.
-4. El KPI es conversación → llamada, NO el clic.
-5. Primeros $10k/día validan: CPA < $8.000 a 15 días = subir. CPA > $15.000 = pausar y revisar.
-6. Escasez REAL: 5 cupos son 5. Cierran viernes = cierran viernes.` },
+plantillas: { t: "Plantillas copy-paste Ads Manager (C1 Ventas + C2 Visitas Web LPV)", txt:
+`REGLA TÉCNICA EN AMBAS CAMPAÑAS: Ubicaciones Manuales → Audience Network APAGADO (0%) · Messenger APAGADO · Solo IG + FB (Feeds, Stories, Reels).
+
+CAMPAÑA C1 (VENTAS PIXEL · 60% PRESUPUESTO):
+- Destino: https://fuxia.com.co/?utm_source=meta&utm_medium=cpc&utm_campaign=c1_ventas_pixel
+- Texto 1A (Pixar Sistema 20d): "12 diseños bonitos al mes NO llenan la agenda de tu consultorio ni de tu negocio en Medellín. En FUXIA instalamos en 20 días garantizados tu sistema medible (Landing rápida + Píxel + Google Maps + Meta Ads sin clics basura), desde $750k/mes desde mes 2 o puente Combo Presencia $550k abonable."
+- Título: Sistema de Clientes en 20 Días · Diagnóstico Gratis · Botón: Más información.
+
+CAMPAÑA C2 (TRÁFICO LPV · 40% PRESUPUESTO):
+- Destino: https://fuxia.com.co/?utm_source=meta&utm_medium=cpc&utm_campaign=c2_trafico_lpv
+- Objetivo de rendimiento: Maximizar número de visitas a la página de destino (LPV).
+- Texto 2A (Pixar Sin Audience Network): "Esta casilla oculta en Meta Ads se traga hasta el 70% de tu presupuesto en clics accidentales en juegos móviles. Auditamos gratis en 15 min tu Google Maps, IG y campañas en Medellín."
+- Título: Apaga los Clics Basura · Diagnóstico Gratis 15 min · Botón: Más información.
+
+FLUJO DE ENTRADA EN LA WEB:
+Visitante entra a fuxia.com.co → Bot IA (+57 324 396 4088) filtra y agenda cita en Google Calendar (Lun–Vie 2:00 a 3:00 p. m. con confirmación al correo) → Cierre humano en WhatsApp Business (+57 323 531 5015).` },
+
+checklist16: { t: "Checklist lanzamiento C1 + C2 (sin Audience Network)", txt:
+`[ ] Audience Network 100% DESMARCADO en C1 y C2 (Ubicaciones Manuales: solo IG y FB)
+[ ] C2 configurada en "Visitas a la página de destino (LPV)" (NO clics en el enlace)
+[ ] Píxel 1632121441954497 disparando PageView, Lead y Contact en fuxia.com.co
+[ ] Botones de la web apuntando al Bot IA (+57 324 396 4088) + Google Calendar Lun–Vie 2–3 p. m. activo
+[ ] Reels con Personaje Pixar FUXIA subidos (1A en C1 y 2A en C2) + Carrusel comparativo en reserva
+[ ] Presupuesto asignado en pestaña KPIs (60% C1 Ventas / 40% C2 LPV) y 6 días sin tocar` },
+
+reglas: { t: "7 reglas que no se rompen", txt:
+`1. NUNCA botón "Promocionar publicación". Siempre Ads Manager.
+2. PROHIBIDO Audience Network: siempre Ubicaciones Manuales (solo Instagram y Facebook).
+3. NO tocar las campañas los primeros 6 días (aprendizaje limpio).
+4. En Tráfico (C2) optimizar SIEMPRE a Visitas a la página de destino (LPV >= 75%), nunca a clics sueltos.
+5. Atención inmediata 24/7 en Bot (+57 324 396 4088), agenda Google Calendar 2–3 p. m. y cierre consultivo en +57 323 531 5015.
+6. Prospección diaria con Scoring ICP (priorizar Tier A >= 80 pts en Salud/Odontología/Estética en Medellín).
+7. Escasez REAL: máximo 5 montajes nuevos al mes para cumplir la garantía escrita de 20 días.` },
 
 arbol: { t: "Árbol NO vende — D16/D21/D31/D37 (3 capas)", txt:
 `SOLO usar con 6+ días sin tocar. Si no, NO TOCAR y salir.
@@ -484,21 +503,21 @@ const PLAN = [
 { i: 11, fase: "F1 · Base", titulo: "Día 5 — Carrusel Oferta 4 Pasos (Campañas + Combo $550k)", tareas: ["📢 PUBLICAR en IG + Facebook álbum (Dia5_Viernes_Carrusel_Sistema_Oferta — enfoque campañas bien estructuradas) + Threads oferta transparente", "📤 ENVIAR tú: seguimiento 48h a los DMs/leads de lunes y martes que dejaron en visto (Guion #5)", "📤 ENVIAR tú: 5 DMs nuevos en frío a negocios locales de Medellín (Guion #1)", "📥 RESPONDER <1h preguntas de precio con Guion C (Combo $550k + $1.5M)"], kpi: "Follow-ups hechos + oferta campañas publicada" },
 { i: 12, fase: "F1 · Base", titulo: "Día 6 — Reel Objeción 'Pautar es caro' vs. Promocionar + Stories Q&A", tareas: ["📢 PUBLICAR en IG + TikTok + Facebook (Dia6_Sabado_Reel_ROI_Es_Caro.mp4 — caption ROI campañas) + 2 Stories Q&A Meta Ads + Threads", "📤 ENVIAR tú: 4 DMs nuevos en frío (Guion #1)", "📥 RESPONDER <1h caja de preguntas sobre Meta Ads, DMs y WhatsApp entrantes"], kpi: "Reel ROI campañas + Q&A Meta Ads activos" },
 { i: 13, fase: "F1 · Base", titulo: "Día 7 — Revisión Semana 1 (sin prospección fría)", tareas: ["📊 Abrir Tablero y contar totales S1 vs meta (20 leads / 10 conv. / 2 llamadas)", "📢 Anotar qué pieza en IG/TikTok/Threads/FB generó más DMs o guardados (ganadores para Meta Ads)", "📥 RESPONDER <1h solo mensajes entrantes y exportar respaldo JSON/CSV"], kpi: "Informe S1 + respaldo guardado" },
-{ i: 14, fase: "F1 · Base", titulo: "Día 8 — Reel Meta Ads con $10k–$20k/día (Estructura 2 anuncios + 6 días)", tareas: ["📢 PUBLICAR en IG + TikTok + Facebook (Dia8_Lunes_Reel_MetaAds_Estructura.mp4) + Threads regla 2 anuncios + 2 grupos FB Medellín", "📤 ENVIAR tú: 5 DMs nuevos en frío a negocios locales (Guion #1)", "📥 RESPONDER <1h todos los mensajes/comentarios entrantes"], kpi: "4 redes S2 activas + 5 DMs enviados" },
-{ i: 15, fase: "F1 · Base", titulo: "Día 9 — Carrusel Antes y Después (Botón Promocionar vs. Campaña Estructurada)", tareas: ["📢 PUBLICAR en IG + Facebook álbum (Dia9_Martes_Carrusel_Antes_Despues — contraste pauta improvisada vs. Ads Manager) + Threads", "📤 ENVIAR tú: 5 DMs nuevos en frío (Guion #1)", "📥 RESPONDER <1h y calificar prospectos con filtro de 3 preguntas (Guion A)"], kpi: "Carrusel Antes/Después vivo + leads calificados", docs: ["creativoA"] },
-{ i: 16, fase: "F1 · Base", titulo: "Día 10 — Stories Encuesta Meta Ads + Agendamiento", tareas: ["📢 PUBLICAR 3 Stories IG/FB (Encuesta: 'Miedo a perder plata 💸' vs 'No sé estructurarlos 🧩') + Threads pregunta Meta Ads", "📤 ENVIAR tú: DM personalizado a TODOS los votantes según su voto (Guion #4) + 5 DMs nuevos", "📥 RESPONDER <1h y agendar llamadas de diagnóstico de 15 min"], kpi: "Encuesta Meta Ads + calls en agenda" },
-{ i: 17, fase: "F1 · Base", titulo: "Día 11 — Reel Anatomía de un Anuncio que Sí Trae Clientes (4 piezas)", tareas: ["📢 PUBLICAR en IG + TikTok + Facebook (Dia11_Jueves_Reel_Anatomia_Anuncio.mp4) + Threads checklist creativo", "📤 ENVIAR tú: seguimiento a TODOS los leads de Semana 1 que no respondieron (Guion #5) + 5 DMs nuevos", "📥 RESPONDER <1h mensajes entrantes y registrar en Tablero"], kpi: "Reel creativos publicado + follow-ups S1" },
-{ i: 18, fase: "F1 · Base", titulo: "Día 12 — Carrusel Google Maps + Combo $550k (Reserva #3)", tareas: ["📢 PUBLICAR en IG + Facebook álbum (Dia12_Viernes_Carrusel_GoogleMaps_Combo) + Threads + TikTok clip Maps", "📤 ENVIAR tú: 5 DMs a negocios locales con ficha incompleta en Google Maps (Guion #1)", "📥 RESPONDER <1h los mensajes de 'COMBO' con Guion D (cierre rápido $550k abonable)"], kpi: "Oferta Combo $550k en 4 redes" },
-{ i: 19, fase: "F1 · Base", titulo: "Día 13 — Reel Caso Real + Método FUXIA (Anuncio 1A: DB Digital + KATOBO)", tareas: ["📢 PUBLICAR en IG + TikTok + Facebook (Dia13_Sabado_Reel_Caso_Real_Sistema.mp4 — enfoque método y campañas) + 2 Stories Q&A + Threads", "📤 ENVIAR tú: 4 DMs nuevos en frío (Guion #1)", "📥 RESPONDER <1h comentarios SISTEMA y Q&A entrantes"], kpi: "Prueba social viva (Anuncio 1A)" },
-{ i: 20, fase: "F1 · Base", titulo: "Día 14 — Revisión 14 días + Pre-pauta Día 16", tareas: ["📊 Revisar totales 14 días en Tablero vs meta F1 (20/10/2) y exportar respaldo JSON/CSV", "🎯 Verificar público 'IG @fuxia_oficial | Interacción 30d' (ideal 500+; si <500 agrupar IG 90d + VV 50% + FB + web)", "🎯 Dejar borrador C1 en Ads Manager con 2 anuncios ganadores (1A + 1B) + reserva #3 (Día 12) y mensaje precargado 3 opciones"], kpi: "Pre-pauta verificada" },
-{ i: 21, fase: "F1 · Base", titulo: "Día 15 — Pre-lanzamiento C1", tareas: ["Pasar checklist de lanzamiento completo", "Verificar públicos nativos Meta (IG + video 50%) ≥100 personas", "Subir 2 creativos ganadores en C1 borrador (3º en reserva)", "Anunciar en historias: 'mañana arranca pauta'"], kpi: "C1 lista para publicar", tip: "Priorizá públicos de IG/video: el Pixel web solo dispara si aceptan cookies.", docs: ["checklist16", "plantillas"] },
+{ i: 14, fase: "F1 · Base", titulo: "Día 8 — Reel Pixar Meta Ads ($10k–$20k/día · 2 anuncios · 0% Audience Network)", tareas: ["📢 PUBLICAR Reel Pixar en IG + TikTok + Facebook (Dia8_Lunes_Reel_MetaAds_Estructura.mp4) + Threads regla 2 anuncios", "📤 PROSPECCIÓN ICP: contactar 3 clínicas Tier A en pestaña 'Prospección ICP' (Equal, Skin Hair, Glow Medical)", "📥 RESPONDER <1h mensajes entrantes y verificar agenda Google Calendar (Lun–Vie 2–3 p. m.)"], kpi: "Reel Pixar #1 + 3 clínicas Tier A contactadas" },
+{ i: 15, fase: "F1 · Base", titulo: "Día 9 — Carrusel Antes y Después (Botón Promocionar vs. Sistema FUXIA sin Audience Network)", tareas: ["📢 PUBLICAR en IG + Facebook álbum (Dia9_Martes_Carrusel_Antes_Despues actualizado) + Threads", "📤 PROSPECCIÓN ICP: contactar siguientes 3 clínicas Tier A (YOU Medicine, ODONTOSS, Clínica Implantes)", "📥 RESPONDER <1h y registrar prospectos en Tablero con fecha de seguimiento +3 días"], kpi: "Carrusel vivo + 6 clínicas en CRM", docs: ["creativoA"] },
+{ i: 16, fase: "F1 · Base", titulo: "Día 10 — Stories Pixar Encuesta Meta Ads + Agendamiento Google Calendar", tareas: ["📢 PUBLICAR 3 Stories Pixar IG/FB (Dia10_Miercoles_Stories: fuga Audience Network + Encuesta + Link web)", "📤 ENVIAR tú: DM personalizado a cada votante de la encuesta + 3 clínicas Tier A/B (OralStudio, Mery Álvarez, Dentalix)", "📥 AGENDAR diagnósticos gratis (Lun–Vie 2:00 a 3:00 p. m.) con confirmación al correo"], kpi: "Encuesta activa + citas en Google Calendar" },
+{ i: 17, fase: "F1 · Base", titulo: "Día 11 — Reel Pixar Anatomía de un Anuncio que Sí Trae Clientes (4 piezas Ad Library)", tareas: ["📢 PUBLICAR Reel Pixar en IG + TikTok + Facebook (Dia11_Jueves_Reel_Anatomia_Anuncio.mp4) + Threads", "📤 ENVIAR tú: Follow-up Día +3 a clínicas del lunes + contactar Oral 10, Dra. Yenny y Wakeup", "📥 RESPONDER <1h mensajes entrantes y actualizar estados en Tablero"], kpi: "12 clínicas Medellín contactadas + Follow-ups D+3" },
+{ i: 18, fase: "F1 · Base", titulo: "Día 12 — Carrusel Google Maps Clínicas/Negocios + Combo Presencia $550k Abonable", tareas: ["📢 PUBLICAR en IG + Facebook álbum (Dia12_Viernes_Carrusel_GoogleMaps_Combo) + Threads", "📤 ENVIAR tú: Follow-up Día +3 a clínicas del martes + auditar 3 consultorios nuevos con Calculadora ICP", "📥 RESPONDER mensajes de 'COMBO' ofreciendo rampa $550k 100% abonable en 30 días"], kpi: "Oferta puente $550k activa en 4 redes" },
+{ i: 19, fase: "F1 · Base", titulo: "Día 13 — Reel Pixar Caso Real + Ecosistema FUXIA (DB Digital + KATOBO)", tareas: ["📢 PUBLICAR Reel Pixar en IG + TikTok + Facebook (Dia13_Sabado_Reel_Caso_Real_Sistema.mp4) + 2 Stories Pixar Q&A", "📤 ENVIAR tú: Follow-up Día +3 a clínicas de mitad de semana", "📥 RESPONDER Q&A y confirmar asistencia de citas agendadas para el lunes 2:00 p. m."], kpi: "Prueba social Pixar viva + citas confirmadas" },
+{ i: 20, fase: "F1 · Base", titulo: "Día 14 — Revisión 14 días + QA Técnico C1 Ventas y C2 LPV (0% Audience Network)", tareas: ["📊 Abrir pestaña KPIs y comparar avance vs Objetivos SMART 30d + exportar respaldo JSON", "🎯 Verificar en Meta Ads Manager borradores C1 (Ventas Pixel) y C2 (Tráfico LPV) con Audience Network 100% APAGADO", "🎯 Dejar cargados en Semana 3 los Reels Pixar (Anuncio_C1_Ventas_1A y Anuncio_C2_VisitasWeb_2A)"], kpi: "QA C1 + C2 sin Audience Network aprobado" },
+{ i: 21, fase: "F1 · Base", titulo: "Día 15 — Reel Pixar Sistema 20 Días + Pre-encendido C1 y C2", tareas: ["📢 PUBLICAR Reel Pixar (FUXIA_Semana3/Anuncio_C1_Ventas_1A_Pixar_Sistema_20Dias.mp4) en orgánico", "📤 ENVIAR Follow-up Día +7 (cierre con micro-aporte de valor) a clínicas de Semana 2 sin respuesta", "✅ Pasar Checklist Día 16 completo (Píxel 1632121441954497 + Bot 324 + Calendar 2–3 p. m.)"], kpi: "C1 y C2 listas para encender", tip: "Verifica ubicaciones manuales: 0% Audience Network antes de activar.", docs: ["checklist16", "plantillas"] },
 
-{ i: 22, fase: "F2 · Tracción", titulo: "Día 16 — PUBLICAR C1 + reel proceso", tareas: ["Pasar Árbol NO vende Capa 1 (pixel + WA + UTMs)", "Publicar Campaña 1 de retargeting nativo Meta", "Publicar reel proceso C + caption día 16", "Responder <1h todo (ángulo temporada diciembre)"], kpi: "C1 activa", tip: "Desde hoy: NO TOCAR 6 días.", docs: ["arbol", "camp1", "creativoC"] },
-{ i: 23, fase: "F2 · Tracción", titulo: "Día 17 — Observar", tareas: ["Solo revisar rechazos", "Orgánico normal + 5 DMs", "Anotar leads y calidad"], kpi: "0 rechazos" },
-{ i: 24, fase: "F2 · Tracción", titulo: "Día 18 — Reel caso orgánico", tareas: ["Publicar reel caso A + caption (comentá SISTEMA)", "5 DMs", "Responder comentarios al instante"], kpi: "Comentarios SISTEMA", docs: ["creativoA"] },
-{ i: 25, fase: "F2 · Tracción", titulo: "Día 19 — Sostener", tareas: ["Orgánico + 5 DMs", "Calificar chats con las 3 preguntas", "Agendar llamadas"], kpi: "Calls agendadas" },
-{ i: 26, fase: "F2 · Tracción", titulo: "Día 20 — Sostener", tareas: ["Orgánico + 5 DMs", "Follow-up a propuestas", "Anotar objeciones"], kpi: "Pipeline vivo" },
-{ i: 27, fase: "F2 · Tracción", titulo: "Día 21 — OPTIMIZACIÓN C1", tareas: ["Pasar Árbol NO vende (Capas 1-2-3) solo si lleva 6 días intacta", "Comparar costo/conversación A vs B vs C", "Ganador +30%, pausar 2 perdedores", "Anotar ángulo ganador"], kpi: "C1 optimizada", tip: "El dato manda, no el gusto.", docs: ["arbol", "camp1"] },
+{ i: 22, fase: "F2 · Tracción", titulo: "Día 16 — ENCENDER C1 (Ventas Pixel) + C2 (Visitas Web LPV) + Carrusel Comparativo", tareas: ["🚀 Activar en Meta Ads Manager C1 (60% presupuesto) y C2 (40% presupuesto) SIN Audience Network", "📢 PUBLICAR Carrusel Dia16_Martes_Carrusel_AgenciaLikes_vs_Fuxia + Reel C2 en TikTok/IG", "📤 Auditar 5 clínicas nuevas en pestaña 'Prospección ICP' y pasarlas al CRM", "📥 Atender leads del Bot 324 y cierres directos en WhatsApp Business 323"], kpi: "C1 + C2 activas (0% Audience Network)", tip: "Desde hoy: 6 días sin tocar presupuesto ni segmentación.", docs: ["arbol", "camp1", "camp2"] },
+{ i: 23, fase: "F2 · Tracción", titulo: "Día 17 — Monitoreo Ratio Clic→LPV y Prospección", tareas: ["🔍 Verificar en Ads Manager: 0 rechazos y Ratio Clic→LPV >= 75% en C2", "📤 Contactar 5 prospectos calificados con Calculadora ICP + seguimiento CRM", "📞 Ejecutar diagnósticos de 15 min (2:00 a 3:00 p. m.) y enviar propuestas en <30 min"], kpi: "Ratio Clic→LPV >= 75%" },
+{ i: 24, fase: "F2 · Tracción", titulo: "Día 18 — Reel Pixar Control de Presupuesto y CPL (Anuncio 1B)", tareas: ["📢 PUBLICAR Reel Pixar (FUXIA_Semana3/Dia18_Jueves_Reel_Pixar_Presupuesto_y_CPL.mp4)", "📤 5 contactos nuevos ICP Salud/Comercio + seguimiento propuestas abiertas", "📊 Registrar visitas LPV y gasto parcial en pestaña KPIs"], kpi: "Reel Pixar #6 publicado + propuestas activas", docs: ["creativoA"] },
+{ i: 25, fase: "F2 · Tracción", titulo: "Día 19 — Escasez Real (5 montajes/mes) + Cierres Puente $550k", tareas: ["📢 Publicar post/stories de cupos disponibles de montaje garantizado en 20 días", "📤 5 contactos ICP + empujar Combo Presencia $550k abonable a prospectos indecisos", "📞 Diagnósticos 2:00–3:00 p. m. por línea 323"], kpi: "Citas realizadas + cierres puente" },
+{ i: 26, fase: "F2 · Tracción", titulo: "Día 20 — Seguimiento de Propuestas", tareas: ["📤 Seguimiento 48h a todas las propuestas enviadas en la semana", "📢 Stories de prueba física (velocidad web + auditoría Maps en vivo)", "📊 Actualizar etapas en Tablero CRM"], kpi: "Pipeline limpio al cierre S3" },
+{ i: 27, fase: "F2 · Tracción", titulo: "Día 21 — CORTE DE 6 DÍAS: Motor Automático de Presupuesto (C1 vs C2)", tareas: ["📊 Ingresar métricas reales de 6 días en pestaña 'KPIs' (Gasto, Clics, LPV, Leads)", "⚙️ Aplicar recomendación automática del Motor de Presupuesto (+20% ganadora o rotar gancho 3s)", "📝 Registrar aprendizaje e iteración en 'Control de Versiones' (pestaña Estrategia & 7Ps)"], kpi: "Presupuesto reasignado con datos reales", tip: "El semáforo SMART manda sobre cualquier corazonada.", docs: ["arbol", "camp1", "camp2"] },
 { i: 28, fase: "F2 · Tracción", titulo: "Día 22 — Réplica", tareas: ["Variación del ángulo ganador (mismo hook, otro inicio)", "5 DMs", "Llamadas"], kpi: "Variación lista" },
 { i: 29, fase: "F2 · Tracción", titulo: "Día 23 — Sostener", tareas: ["Orgánico + 5 DMs", "Propuestas pendientes", "Anotar"], kpi: "2 propuestas (meta F2)" },
 { i: 30, fase: "F2 · Tracción", titulo: "Día 24 — Sostener", tareas: ["Orgánico + historias", "5 DMs", "Revisar CPL acumulado"], kpi: "CPL controlado" },
@@ -546,27 +565,27 @@ const CSS = `
 .fx * { box-sizing: border-box; margin: 0; padding: 0; }
 .fx { background: ${BG}; min-height: 100vh; font-family: 'Syne', sans-serif; color: ${T1}; font-size: 15px; }
 .fx-mono { font-family: 'JetBrains Mono', monospace; }
-.fx-tab { background: transparent; border: none; color: ${T2}; font-family: 'Syne', sans-serif; font-size: 13.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 11px 15px; cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; }
+.fx-tab { background: transparent; border: none; color: ${T2}; font-family: 'Syne', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 11px 14px; cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; }
 .fx-tab.on { color: #F072FF; border-bottom-color: ${F}; }
 .fx-card { background: ${S1}; border: 1px solid ${B2}; border-radius: 12px; padding: 18px 20px; }
-.fx-label { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${T3}; }
-.fx-h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
-.fx-h2 { font-size: 17.5px; font-weight: 700; color: ${T1}; }
-.fx-body { font-size: 14.5px; line-height: 1.7; color: ${T2}; }
+.fx-label { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: ${T3}; }
+.fx-h1 { font-size: 25px; font-weight: 800; letter-spacing: -0.5px; }
+.fx-h2 { font-size: 16.5px; font-weight: 700; color: ${T1}; }
+.fx-body { font-size: 14px; line-height: 1.7; color: ${T2}; }
 .fx-pill { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 600; padding: 4px 11px; border-radius: 20px; }
 .fx-day { background: transparent; border: 1px solid ${B2}; color: ${T2}; font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 600; min-width: 40px; height: 40px; border-radius: 20px; cursor: pointer; padding: 0 9px; }
 .fx-day.on { border-color: ${F}; color: #F072FF; background: rgba(224,64,251,0.14); }
 .fx-doc { background: ${S2}; border: 1px solid ${B2}; border-radius: 8px; padding: 0 14px; margin-top: 10px; }
-.fx-doc summary { cursor: pointer; font-family: 'JetBrains Mono', monospace; font-size: 13.5px; font-weight: 700; color: #F072FF; padding: 13px 0; list-style: none; }
+.fx-doc summary { cursor: pointer; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #F072FF; padding: 13px 0; list-style: none; }
 .fx-doc summary::-webkit-details-marker { display: none; }
 .fx-doc summary:before { content: "+ "; font-weight: 700; }
 .fx-doc[open] summary:before { content: "– "; }
-.fx-doc pre { font-family: 'JetBrains Mono', monospace; font-size: 13.5px; line-height: 1.75; color: ${T1}; white-space: pre-wrap; word-break: break-word; padding-bottom: 14px; }
+.fx-doc pre { font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.75; color: ${T1}; white-space: pre-wrap; word-break: break-word; padding-bottom: 14px; }
 .fx-task { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border: none; border-bottom: 1px solid ${B2}; background: transparent; width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer; }
 .fx-task:last-child { border-bottom: none; }
 .fx-cb { width: 20px; height: 20px; border: 1.5px solid ${T3}; border-radius: 4px; flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #000; font-weight: 700; }
 .fx-cb.on { background: ${F}; border-color: ${F}; }
-.fx-txt { font-size: 14.5px; line-height: 1.65; color: ${T1}; }
+.fx-txt { font-size: 14px; line-height: 1.65; color: ${T1}; }
 .fx-txt.on { color: ${T3}; text-decoration: line-through; }
 .fx-bar { height: 7px; background: ${S2}; border-radius: 4px; overflow: hidden; }
 .fx-bar > div { height: 100%; border-radius: 4px; }
@@ -585,9 +604,9 @@ const CSS = `
 .fx-sticky-prog { position: sticky; top: 0; z-index: 20; background: rgba(7,7,7,0.94); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(224,64,251,0.28); padding: 8px 20px; }
 .fx-badge { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700; padding: 3px 9px; border-radius: 14px; border: 1px solid ${B2}; color: ${T1}; background: rgba(255,255,255,0.05); }
 @media (max-width: 640px) {
-  .fx-h1 { font-size: 22px; }
+  .fx-h1 { font-size: 20px; }
   .fx-card { padding: 14px 14px; }
-  .fx-tab { font-size: 12px; padding: 10px 11px; letter-spacing: 0.06em; }
+  .fx-tab { font-size: 11.5px; padding: 10px 10px; letter-spacing: 0.05em; }
   .fx-day { min-width: 38px; height: 38px; }
 }
 `;
@@ -735,6 +754,29 @@ export default function FuxiaTrafico() {
   const [busqueda, setBusqueda] = useState("");
   const [editingId, setEditingId] = useState(null);
   const [editForm, setEditForm] = useState(null);
+  const [versiones, setVersiones] = useState(VERSIONES_ESTRATEGIA_INIT);
+  const [verForm, setVerForm] = useState({ ver: "v3.1", hipotesis: "", cambios: "", resultado: "En medición" });
+  const [budgetCfg, setBudgetCfg] = useState({
+    presupuestoMes: 450000,
+    horizonteDias: 30,
+    gastoC1: 0,
+    leadsC1: 0,
+    gastoC2: 0,
+    clicsC2: 0,
+    lpvC2: 0
+  });
+  const [icpInput, setIcpInput] = useState({
+    nombre: "",
+    sector: "Odontología / Medicina Estética",
+    zona: "El Poblado / Laureles / Envigado",
+    handle: "",
+    ticketAlto: true,
+    sinPixelOLinktree: true,
+    mapsDebil: true,
+    friccionAgenda: true,
+    sinAnunciosEstructurados: true
+  });
+  const [icpFiltroTier, setIcpFiltroTier] = useState("Todos");
   const [form, setForm] = useState({
     tienda: "",
     contacto: "",
@@ -767,10 +809,99 @@ export default function FuxiaTrafico() {
         setPipe({ pautaReal: Number(p.pautaReal) || 0, leads: p.leads });
       }
     } catch (e) {}
+    try {
+      const v = JSON.parse(localStorage.getItem("fuxia_estrategia_versiones_v1") || "null");
+      if (Array.isArray(v) && v.length > 0) setVersiones(v);
+    } catch (e) {}
+    try {
+      const b = JSON.parse(localStorage.getItem("fuxia_budget_cfg_v1") || "null");
+      if (b && typeof b === "object") setBudgetCfg((prev) => Object.assign({}, prev, b));
+    } catch (e) {}
   }, []);
   function savePipe(next) {
     setPipe(next);
     try { localStorage.setItem(PIPE_KEY, JSON.stringify(next)); } catch (e) {}
+  }
+  function saveBudgetCfg(patch) {
+    setBudgetCfg((prev) => {
+      const next = Object.assign({}, prev, patch);
+      try { localStorage.setItem("fuxia_budget_cfg_v1", JSON.stringify(next)); } catch (e) {}
+      return next;
+    });
+  }
+  function addVersionLog(e) {
+    e.preventDefault();
+    if (!verForm.hipotesis.trim()) return;
+    const item = {
+      ver: verForm.ver.trim() || ("v3." + versiones.length),
+      fecha: todayIso(),
+      hipotesis: verForm.hipotesis.trim(),
+      cambios: verForm.cambios.trim() || "Iteración táctica aplicada",
+      resultado: verForm.resultado.trim() || "En medición",
+      estado: "Iteración activa"
+    };
+    const next = [item, ...versiones];
+    setVersiones(next);
+    try { localStorage.setItem("fuxia_estrategia_versiones_v1", JSON.stringify(next)); } catch (err) {}
+    setVerForm({ ver: "v3." + (versiones.length + 1), hipotesis: "", cambios: "", resultado: "En medición" });
+  }
+  function nextFollowupIso(daysAhead) {
+    const d = new Date(Date.now() + daysAhead * 86400000);
+    return d.toISOString().slice(0, 10);
+  }
+  function makeLeadUid() {
+    if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
+      return crypto.randomUUID().slice(0, 12);
+    }
+    return String(Date.now());
+  }
+  function pushProspectToCrm(p) {
+    const exists = pipe.leads.some((l) => l.tienda.toLowerCase() === p.nombre.toLowerCase());
+    if (exists) {
+      setSyncMsg("ℹ " + p.nombre + " ya está registrado en tu Tablero CRM.");
+      setTimeout(() => setSyncMsg(""), 3000);
+      return;
+    }
+    const nuevo = {
+      id: "icp-" + makeLeadUid(),
+      fecha: todayIso(),
+      tienda: p.nombre,
+      contacto: (p.instagram || "") + (p.whatsapp ? " · " + p.whatsapp : ""),
+      canal: p.canal || "DM IG",
+      etapa: "Lead",
+      plan: p.plan,
+      valor: p.valor,
+      seguimiento: nextFollowupIso(3),
+      nota: "[ICP " + p.icpScore + "/100 · " + p.zona + "] " + p.diagnostico
+    };
+    savePipe({ pautaReal: pipe.pautaReal, leads: [nuevo, ...pipe.leads] });
+    setSyncMsg("✓ " + p.nombre + " enviado al CRM con seguimiento automático en +3 días.");
+    setTimeout(() => setSyncMsg(""), 3500);
+  }
+  function importMedellinPortfolio() {
+    const existingNames = new Set(pipe.leads.map((l) => l.tienda.toLowerCase()));
+    const toAdd = PROSPECTOS_SALUD_MEDELLIN
+      .filter((p) => !existingNames.has(p.nombre.toLowerCase()))
+      .map((p, idxP) => ({
+        id: "salud-med-" + idxP + "-" + makeLeadUid(),
+        fecha: todayIso(),
+        tienda: p.nombre,
+        contacto: p.instagram + " · " + p.whatsapp,
+        canal: p.canal,
+        etapa: "Lead",
+        plan: p.plan,
+        valor: p.valor,
+        seguimiento: nextFollowupIso(3),
+        nota: "[ICP " + p.icpScore + "/100 · " + p.tier + " · " + p.zona + "] " + p.diagnostico
+      }));
+    if (toAdd.length === 0) {
+      setSyncMsg("ℹ Las 12 clínicas verificadas de Medellín ya están en tu CRM.");
+      setTimeout(() => setSyncMsg(""), 3500);
+      return;
+    }
+    savePipe({ pautaReal: pipe.pautaReal, leads: [...toAdd, ...pipe.leads] });
+    setSyncMsg("✓ " + toAdd.length + " clínicas reales de Medellín cargadas al CRM con seguimiento programado.");
+    setTimeout(() => setSyncMsg(""), 4000);
   }
   function goToTodayFuxia() {
     const ti = getTodayFuxiaIdx();
@@ -797,7 +928,7 @@ export default function FuxiaTrafico() {
     const tienda = form.tienda.trim();
     if (!tienda) return;
     const item = {
-      id: Date.now() + "-" + Math.random().toString(36).slice(2, 6),
+      id: Date.now() + "-" + makeLeadUid(),
       fecha: todayIso(),
       tienda,
       contacto: form.contacto.trim(),
@@ -870,12 +1001,14 @@ export default function FuxiaTrafico() {
   }
   function exportBackupJson() {
     const payload = {
-      version: 1,
+      version: 2,
       app: "FUXIA_TRAFICO",
       exportedAt: new Date().toISOString(),
       pipe,
       checks,
-      fpChecks
+      fpChecks,
+      versiones,
+      budgetCfg
     };
     try {
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8;" });
@@ -914,6 +1047,14 @@ export default function FuxiaTrafico() {
         if (data.fpChecks && typeof data.fpChecks === "object") {
           setFpChecks(data.fpChecks);
           try { localStorage.setItem(FP_CHECKS_KEY, JSON.stringify(data.fpChecks)); } catch (err) {}
+        }
+        if (Array.isArray(data.versiones) && data.versiones.length > 0) {
+          setVersiones(data.versiones);
+          try { localStorage.setItem("fuxia_estrategia_versiones_v1", JSON.stringify(data.versiones)); } catch (err) {}
+        }
+        if (data.budgetCfg && typeof data.budgetCfg === "object") {
+          setBudgetCfg((prev) => Object.assign({}, prev, data.budgetCfg));
+          try { localStorage.setItem("fuxia_budget_cfg_v1", JSON.stringify(data.budgetCfg)); } catch (err) {}
         }
         setSyncMsg("✓ Respaldo restaurado: " + importedLeads + " leads + progreso sincronizados.");
       } catch (err) {
@@ -1045,6 +1186,8 @@ export default function FuxiaTrafico() {
           <div className="scrollx" style={{ display: "flex" }}>
             {[
               ["cal", "Calendario"],
+              ["est", "Estrategia & 7Ps"],
+              ["icp", "Prospección ICP"],
               ["redes", "Redes FUXIA"],
               ["personal", "Marca Personal"],
               ["tab", "Tablero (" + totalLeads + ")"],
@@ -1371,6 +1514,263 @@ export default function FuxiaTrafico() {
           );
         })()}
 
+        {tab === "est" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+            <div className="fx-card" style={{ borderColor: "rgba(224,64,251,0.45)" }}>
+              <div className="fx-label" style={{ color: F, marginBottom: 6 }}>Diagnóstico de Posicionamiento de Marca · FUXIA Medellín</div>
+              <div className="fx-body" style={{ color: T1, fontWeight: 600, marginBottom: 10 }}>{POSICIONAMIENTO_FUXIA.declaracion}</div>
+              <div style={{ padding: "10px 12px", background: S2, borderLeft: "2px solid " + OK, borderRadius: 6, fontSize: 13, color: T2, marginBottom: 12 }}>
+                <b style={{ color: OK }}>Brecha ganadora:</b> {POSICIONAMIENTO_FUXIA.brecha}
+              </div>
+              <div className="fx-fgrid">
+                {POSICIONAMIENTO_FUXIA.antesVsAhora.map((row) => (
+                  <div key={row.dim} style={{ background: S2, border: "1px solid " + B2, borderRadius: 8, padding: "10px 12px" }}>
+                    <div className="fx-mono" style={{ fontSize: 11, color: WARN, marginBottom: 4 }}>{row.dim}</div>
+                    <div style={{ fontSize: 12, color: T3, marginBottom: 4 }}>Antes: {row.antes}</div>
+                    <div style={{ fontSize: 12.5, color: T1, fontWeight: 600 }}>Ahora: {row.ahora}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="fx-card">
+              <div className="fx-label" style={{ color: WARN, marginBottom: 10 }}>Matriz FODA (SWOT) + Acciones Tácticas Cruzadas</div>
+              <div className="fx-fgrid" style={{ marginBottom: 12 }}>
+                {[
+                  ["Fortalezas", FODA_FUXIA.fortalezas, OK],
+                  ["Oportunidades", FODA_FUXIA.oportunidades, "#38BDF8"],
+                  ["Debilidades", FODA_FUXIA.debilidades, WARN],
+                  ["Amenazas", FODA_FUXIA.amenazas, GASTO]
+                ].map(([titulo, items, col]) => (
+                  <div key={titulo} style={{ background: S2, border: "1px solid " + B2, borderRadius: 8, padding: "12px" }}>
+                    <div className="fx-mono" style={{ fontSize: 12, fontWeight: 700, color: col, marginBottom: 6 }}>{titulo}</div>
+                    {items.map((it) => (
+                      <div key={it} style={{ fontSize: 12.5, color: T2, lineHeight: 1.5, marginBottom: 5 }}>• {it}</div>
+                    ))}
+                  </div>
+                ))}
+              </div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                {FODA_FUXIA.cruzada.map((c) => (
+                  <div key={c.tipo} style={{ padding: "10px 12px", background: S2, borderRadius: 8, borderLeft: "3px solid " + F }}>
+                    <span className="fx-mono" style={{ fontSize: 11.5, color: F, fontWeight: 700, marginRight: 8 }}>{c.tipo}:</span>
+                    <span style={{ fontSize: 13, color: T1 }}>{c.accion}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="fx-card">
+              <div className="fx-label" style={{ color: "#38BDF8", marginBottom: 10 }}>Patrones Repetitivos Ganadores · Biblioteca de Anuncios de Meta (Colombia)</div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                {PATRONES_META_AD_LIBRARY.map((pt) => (
+                  <div key={pt.patron} style={{ background: S2, border: "1px solid " + B2, borderRadius: 8, padding: "11px 13px" }}>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: T1, marginBottom: 4 }}>{pt.patron}</div>
+                    <div style={{ fontSize: 12.5, color: T2, marginBottom: 4 }}>{pt.hallazgo}</div>
+                    <div className="fx-mono" style={{ fontSize: 11.5, color: OK }}>▸ Acción FUXIA: {pt.aplicacionFuxia}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="fx-card">
+              <div className="fx-label" style={{ color: F, marginBottom: 10 }}>Benchmarking de 8 Competidores Reales en Medellín / Colombia</div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                {COMPETIDORES_BENCHMARK.map((c) => (
+                  <div key={c.agencia} style={{ background: S2, border: "1px solid " + B2, borderRadius: 8, padding: "11px 13px" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 6, marginBottom: 4 }}>
+                      <span style={{ fontSize: 14, fontWeight: 700, color: T1 }}>{c.agencia} <span className="fx-mono" style={{ fontSize: 11, color: T3 }}>({c.web})</span></span>
+                      <span className="fx-badge" style={{ color: WARN, borderColor: WARN }}>{c.precios}</span>
+                    </div>
+                    <div style={{ fontSize: 12.5, color: T2, marginBottom: 4 }}><b>Segmento / Canales:</b> {c.segmento} · {c.canales}</div>
+                    <div style={{ fontSize: 12.5, color: T2, marginBottom: 4 }}><b>Propuesta:</b> {c.propuesta}</div>
+                    <div className="fx-mono" style={{ fontSize: 11.5, color: OK }}>▸ Diferenciación FUXIA: {c.oportunidadFuxia}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="fx-card">
+              <div className="fx-label" style={{ color: OK, marginBottom: 10 }}>Flujo de Decisión y Viabilidad de Rutas Estratégicas (Sobre 40 pts)</div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                {RUTAS_DECISION.map((r) => {
+                  const isWin = r.total >= 35;
+                  return (
+                    <div key={r.ruta} style={{ background: S2, border: "1px solid " + (isWin ? OK : B2), borderRadius: 8, padding: "11px 13px" }}>
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8 }}>
+                        <span style={{ fontSize: 13.5, fontWeight: 700, color: isWin ? OK : T1 }}>{r.ruta}</span>
+                        <span className="fx-pill" style={{ color: isWin ? "#000" : T2, background: isWin ? OK : "rgba(255,255,255,0.06)", fontWeight: 800 }}>{r.estado} · {r.total}/40</span>
+                      </div>
+                      <div className="fx-mono" style={{ fontSize: 11, color: T3, margin: "4px 0" }}>
+                        Costo: {r.costo}/10 · Velocidad retorno: {r.velocidad}/10 · Escalabilidad: {r.escala}/10 · Ajuste FUXIA: {r.ajuste}/10
+                      </div>
+                      <div style={{ fontSize: 12.5, color: T2 }}>{r.razon}</div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="fx-card">
+              <div className="fx-label" style={{ color: F, marginBottom: 10 }}>Arquitectura 7Ps Alineada · FUXIA Marketing Digital</div>
+              <div className="fx-fgrid">
+                {MIX_7PS.map((item) => (
+                  <div key={item.p} style={{ background: S2, border: "1px solid " + B2, borderRadius: 8, padding: "11px 12px" }}>
+                    <div className="fx-mono" style={{ fontSize: 12, fontWeight: 700, color: F, marginBottom: 5 }}>{item.p}</div>
+                    <div style={{ fontSize: 12.5, color: T2, lineHeight: 1.55 }}>{item.detalle}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="fx-card" style={{ borderColor: "rgba(56,189,248,0.4)" }}>
+              <div className="fx-label" style={{ color: "#38BDF8", marginBottom: 8 }}>Control de Versiones Estratégico e Iteraciones (Qué funcionó y qué se ajustó)</div>
+              <form onSubmit={addVersionLog} style={{ display: "flex", flexDirection: "column", gap: 8, marginBottom: 12, background: S2, padding: "12px", borderRadius: 8 }}>
+                <div className="fx-fgrid">
+                  <input className="fx-in" placeholder="Versión (ej. v3.1)" value={verForm.ver} onChange={(e) => setVerForm(Object.assign({}, verForm, { ver: e.target.value }))} />
+                  <input className="fx-in" placeholder="Hipótesis probada *" required value={verForm.hipotesis} onChange={(e) => setVerForm(Object.assign({}, verForm, { hipotesis: e.target.value }))} />
+                  <input className="fx-in" placeholder="Cambio aplicado en creativo/pauta" value={verForm.cambios} onChange={(e) => setVerForm(Object.assign({}, verForm, { cambios: e.target.value }))} />
+                  <input className="fx-in" placeholder="Resultado / Decisión tomada" value={verForm.resultado} onChange={(e) => setVerForm(Object.assign({}, verForm, { resultado: e.target.value }))} />
+                </div>
+                <div style={{ display: "flex", justifyContent: "flex-end" }}>
+                  <button type="submit" className="fx-btn" style={{ background: "#38BDF8" }}>+ Guardar versión estratégica</button>
+                </div>
+              </form>
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                {versiones.map((v, vi) => (
+                  <div key={v.ver + "-" + vi} style={{ background: S2, border: "1px solid " + B2, borderRadius: 8, padding: "10px 12px" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 4 }}>
+                      <span className="fx-mono" style={{ fontSize: 12, fontWeight: 700, color: "#38BDF8" }}>{v.ver} · {v.fecha}</span>
+                      <span className="fx-badge" style={{ color: OK, borderColor: OK }}>{v.estado}</span>
+                    </div>
+                    <div style={{ fontSize: 12.5, color: T1, marginBottom: 3 }}><b>Hipótesis:</b> {v.hipotesis}</div>
+                    <div style={{ fontSize: 12, color: T2, marginBottom: 3 }}><b>Cambios:</b> {v.cambios}</div>
+                    <div className="fx-mono" style={{ fontSize: 11.5, color: WARN }}>▸ Veredicto: {v.resultado}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
+
+        {tab === "icp" && (() => {
+          const customPlan = computeCustomProspect(icpInput);
+          const listProspectos = PROSPECTOS_SALUD_MEDELLIN.filter((p) => icpFiltroTier === "Todos" || p.tier === icpFiltroTier);
+          return (
+            <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+              <div className="fx-card" style={{ borderColor: "rgba(224,64,251,0.45)" }}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 10 }}>
+                  <div>
+                    <div className="fx-label" style={{ color: F }}>Flujo Automatizado: 1. Investigación → 2. Segmentación ICP → 3. Diagnóstico → 4. Contacto y Seguimiento</div>
+                    <div className="fx-h2" style={{ marginTop: 4 }}>Motor de Prospección e ICP Scoring (Salud, Odontología y Estética · Medellín)</div>
+                  </div>
+                  <button type="button" className="fx-btn" onClick={importMedellinPortfolio}>⚡ Cargar las 12 clínicas al CRM</button>
+                </div>
+                {syncMsg ? <div className="fx-mono" style={{ marginTop: 10, fontSize: 12, color: OK, background: S2, padding: "8px 12px", borderRadius: 6, borderLeft: "2px solid " + OK }}>{syncMsg}</div> : null}
+              </div>
+
+              <div className="fx-card" style={{ borderColor: "rgba(138,232,160,0.4)" }}>
+                <div className="fx-label" style={{ color: OK, marginBottom: 8 }}>Calculadora Automática de Puntaje ICP + Generador de Diagnóstico y Secuencia</div>
+                <div className="fx-fgrid" style={{ marginBottom: 10 }}>
+                  <input className="fx-in" placeholder="Nombre clínica o negocio" value={icpInput.nombre} onChange={(e) => setIcpInput(Object.assign({}, icpInput, { nombre: e.target.value }))} />
+                  <input className="fx-in" placeholder="Sector (ej. Implantes, Estética)" value={icpInput.sector} onChange={(e) => setIcpInput(Object.assign({}, icpInput, { sector: e.target.value }))} />
+                  <input className="fx-in" placeholder="Zona (ej. Laureles, Poblado, Envigado)" value={icpInput.zona} onChange={(e) => setIcpInput(Object.assign({}, icpInput, { zona: e.target.value }))} />
+                  <input className="fx-in" placeholder="@instagram o sitio web" value={icpInput.handle} onChange={(e) => setIcpInput(Object.assign({}, icpInput, { handle: e.target.value }))} />
+                </div>
+                <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 12 }}>
+                  {[
+                    ["ticketAlto", "Ticket alto (>$250k COP)"],
+                    ["sinPixelOLinktree", "Usa Linktree / Sin Píxel"],
+                    ["mapsDebil", "Google Maps optimizable"],
+                    ["friccionAgenda", "Fricción en WhatsApp/agenda"],
+                    ["sinAnunciosEstructurados", "Sin anuncios estructurados"]
+                  ].map(([field, lbl]) => {
+                    const active = !!icpInput[field];
+                    return (
+                      <button
+                        key={field}
+                        type="button"
+                        className="fx-pill"
+                        style={{ cursor: "pointer", border: "1px solid " + (active ? OK : B2), color: active ? "#000" : T2, background: active ? OK : "transparent", fontWeight: 700 }}
+                        onClick={() => setIcpInput(Object.assign({}, icpInput, { [field]: !active }))}
+                      >
+                        {active ? "✓ " : ""}{lbl}
+                      </button>
+                    );
+                  })}
+                </div>
+                <div style={{ background: S2, border: "1px solid " + B2, borderRadius: 10, padding: "12px 14px" }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 8 }}>
+                    <span className="fx-h2" style={{ color: OK }}>Puntaje ICP: {customPlan.score}/100 · {customPlan.tier}</span>
+                    <span className="fx-badge" style={{ color: F, borderColor: F }}>Plan ideal: {customPlan.plan}</span>
+                  </div>
+                  <div style={{ fontSize: 12.5, color: T2, marginBottom: 8 }}>
+                    <b>Diagnóstico detectado:</b> {customPlan.hallazgos.join(" · ")}
+                  </div>
+                  <pre style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 12, lineHeight: 1.6, color: T1, whiteSpace: "pre-wrap", background: S1, padding: "10px", borderRadius: 6, marginBottom: 8 }}>{customPlan.mensaje1}</pre>
+                  <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                    <button type="button" className="fx-copybtn" onClick={() => copy("icp-custom-m1", customPlan.mensaje1)}>{copied === "icp-custom-m1" ? "✓ Mensaje 1 copiado" : "Copiar Mensaje 1"}</button>
+                    <button type="button" className="fx-copybtn" onClick={() => copy("icp-custom-f3", customPlan.followup3)}>{copied === "icp-custom-f3" ? "✓ Día +3 copiado" : "Copiar Follow-up D+3"}</button>
+                    <button type="button" className="fx-copybtn" onClick={() => copy("icp-custom-f7", customPlan.followup7)}>{copied === "icp-custom-f7" ? "✓ Día +7 copiado" : "Copiar Cierre Valor D+7"}</button>
+                    <button
+                      type="button"
+                      className="fx-btn"
+                      style={{ marginLeft: "auto" }}
+                      onClick={() => pushProspectToCrm({
+                        nombre: icpInput.nombre.trim() || "Nuevo Prospecto ICP",
+                        instagram: icpInput.handle,
+                        whatsapp: "",
+                        canal: "DM IG",
+                        icpScore: customPlan.score,
+                        zona: icpInput.zona,
+                        plan: customPlan.plan,
+                        valor: customPlan.valor,
+                        diagnostico: customPlan.hallazgos.join(" | ")
+                      })}
+                    >
+                      + Enviar al CRM (+3d)
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div style={{ display: "flex", gap: 6, alignItems: "center", flexWrap: "wrap" }}>
+                <span className="fx-label">Cartera verificada en Medellín ({listProspectos.length}):</span>
+                {["Todos", "Tier A", "Tier B"].map((tr) => (
+                  <button key={tr} type="button" className="fx-pill" style={{ cursor: "pointer", border: "1px solid " + (icpFiltroTier === tr ? F : B2), color: icpFiltroTier === tr ? F : T2, background: icpFiltroTier === tr ? "rgba(224,64,251,0.12)" : "transparent" }} onClick={() => setIcpFiltroTier(tr)}>{tr}</button>
+                ))}
+              </div>
+
+              {listProspectos.map((p) => (
+                <div key={p.id} className="fx-card">
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 6 }}>
+                    <div>
+                      <span className="fx-h2">{p.nombre}</span>
+                      <span className="fx-mono" style={{ fontSize: 11.5, color: T3, marginLeft: 8 }}>{p.sector} · {p.zona}</span>
+                    </div>
+                    <div style={{ display: "flex", gap: 6, alignItems: "center" }}>
+                      <span className="fx-pill" style={{ color: p.icpScore >= 80 ? "#000" : WARN, background: p.icpScore >= 80 ? OK : "rgba(245,200,66,0.12)", fontWeight: 800 }}>ICP {p.icpScore}/100 · {p.tier}</span>
+                      <button type="button" className="fx-copybtn" style={{ borderColor: F, color: "#F072FF" }} onClick={() => pushProspectToCrm(p)}>+ Pasar al CRM</button>
+                    </div>
+                  </div>
+                  <div className="fx-mono" style={{ fontSize: 11.5, color: "#38BDF8", marginBottom: 6 }}>{p.web} · {p.instagram} · {p.whatsapp} · Recomendado: {p.plan}</div>
+                  <div style={{ fontSize: 12.5, color: T2, marginBottom: 6 }}><b>Señales detectadas:</b> {p.senales.join(" · ")}</div>
+                  <div style={{ fontSize: 12.5, color: T1, background: S2, padding: "8px 10px", borderRadius: 6, marginBottom: 8 }}><b>Diagnóstico personalizado:</b> {p.diagnostico}</div>
+                  <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+                    <button type="button" className="fx-copybtn" onClick={() => copy(p.id + "-m1", p.mensaje1)}>{copied === p.id + "-m1" ? "✓ Mensaje 1 copiado" : "Copiar Mensaje 1"}</button>
+                    <button type="button" className="fx-copybtn" onClick={() => copy(p.id + "-f3", p.followup3)}>{copied === p.id + "-f3" ? "✓ Día +3 copiado" : "Copiar Follow-up D+3"}</button>
+                    <button type="button" className="fx-copybtn" onClick={() => copy(p.id + "-f7", p.followup7)}>{copied === p.id + "-f7" ? "✓ Día +7 copiado" : "Copiar Cierre D+7"}</button>
+                  </div>
+                  <details className="fx-doc" style={{ marginTop: 8 }}>
+                    <summary>Ver secuencia completa personalizada (Mensaje 1 · Día +3 · Día +7)</summary>
+                    <pre style={{ fontSize: 12 }}>{`[MENSAJE 1 — CONTACTO INICIAL]\n${p.mensaje1}\n\n[FOLLOW-UP DÍA +3]\n${p.followup3}\n\n[FOLLOW-UP DÍA +7 — CIERRE CON VALOR]\n${p.followup7}`}</pre>
+                  </details>
+                </div>
+              ))}
+            </div>
+          );
+        })()}
+
         {tab === "tab" && (
           <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
             <div className="fx-grid">
@@ -1409,6 +1809,7 @@ export default function FuxiaTrafico() {
                   </span>
                 </div>
                 <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+                  <button type="button" className="fx-copybtn" style={{ borderColor: "#38BDF8", color: "#38BDF8" }} onClick={importMedellinPortfolio}>⚡ Cargar 12 Clínicas Medellín</button>
                   <button type="button" className="fx-copybtn" onClick={exportCsv}>⬇ CSV (Excel)</button>
                   <button type="button" className="fx-copybtn" style={{ borderColor: "rgba(224,64,251,0.55)", color: "#F072FF" }} onClick={exportBackupJson}>💾 Exportar respaldo JSON</button>
                   <label className="fx-copybtn" style={{ cursor: "pointer", borderColor: "rgba(138,232,160,0.55)", color: OK }}>
@@ -1597,10 +1998,91 @@ export default function FuxiaTrafico() {
           </div>
         )}
 
-        {tab === "kpi" && (
-          <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+        {tab === "kpi" && (() => {
+          const planAuto = computeBudgetAndSmartStatus(budgetCfg, {
+            totalLeads,
+            totalLlam,
+            totalCierres,
+            valorCerrado
+          });
+          return (
+          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+            <div className="fx-card" style={{ borderColor: "rgba(224,64,251,0.45)" }}>
+              <div className="fx-label" style={{ color: F, marginBottom: 8 }}>Motor Automatizado de Asignación de Recursos y Presupuesto (0% Audience Network)</div>
+              <div className="fx-fgrid" style={{ marginBottom: 12 }}>
+                <div>
+                  <div className="fx-mono" style={{ fontSize: 11, color: T3, marginBottom: 4 }}>Presupuesto mensual Meta Ads (COP)</div>
+                  <input type="number" step="50000" min="150000" className="fx-in" value={budgetCfg.presupuestoMes} onChange={(e) => saveBudgetCfg({ presupuestoMes: Number(e.target.value) || 0 })} />
+                </div>
+                <div>
+                  <div className="fx-mono" style={{ fontSize: 11, color: T3, marginBottom: 4 }}>Horizonte de evaluación SMART</div>
+                  <select className="fx-in" value={budgetCfg.horizonteDias} onChange={(e) => saveBudgetCfg({ horizonteDias: Number(e.target.value) })}>
+                    <option value={30}>Meta a 30 días (Mes 1)</option>
+                    <option value={60}>Meta a 60 días (Bimestre)</option>
+                  </select>
+                </div>
+                <div>
+                  <div className="fx-mono" style={{ fontSize: 11, color: T3, marginBottom: 4 }}>Gasto real C1 Ventas (COP)</div>
+                  <input type="number" step="10000" min="0" className="fx-in" value={budgetCfg.gastoC1 || ""} placeholder="Ej. 180000" onChange={(e) => saveBudgetCfg({ gastoC1: Number(e.target.value) || 0 })} />
+                </div>
+                <div>
+                  <div className="fx-mono" style={{ fontSize: 11, color: T3, marginBottom: 4 }}>Leads generados por C1</div>
+                  <input type="number" min="0" className="fx-in" value={budgetCfg.leadsC1 || ""} placeholder="Ej. 12" onChange={(e) => saveBudgetCfg({ leadsC1: Number(e.target.value) || 0 })} />
+                </div>
+                <div>
+                  <div className="fx-mono" style={{ fontSize: 11, color: T3, marginBottom: 4 }}>Gasto real C2 Tráfico LPV (COP)</div>
+                  <input type="number" step="10000" min="0" className="fx-in" value={budgetCfg.gastoC2 || ""} placeholder="Ej. 120000" onChange={(e) => saveBudgetCfg({ gastoC2: Number(e.target.value) || 0 })} />
+                </div>
+                <div>
+                  <div className="fx-mono" style={{ fontSize: 11, color: T3, marginBottom: 4 }}>Clics enlace C2 / Visitas LPV reales</div>
+                  <div style={{ display: "flex", gap: 6 }}>
+                    <input type="number" min="0" className="fx-in" placeholder="Clics" value={budgetCfg.clicsC2 || ""} onChange={(e) => saveBudgetCfg({ clicsC2: Number(e.target.value) || 0 })} />
+                    <input type="number" min="0" className="fx-in" placeholder="LPV" value={budgetCfg.lpvC2 || ""} onChange={(e) => saveBudgetCfg({ lpvC2: Number(e.target.value) || 0 })} />
+                  </div>
+                </div>
+              </div>
+
+              <div className="fx-fgrid">
+                <div style={{ background: S2, border: "1px solid rgba(224,64,251,0.4)", borderRadius: 10, padding: "12px 14px" }}>
+                  <div className="fx-mono" style={{ fontSize: 11, color: F }}>C1 VENTAS (CONVERSIONES PIXEL) · {planAuto.pctC1}%</div>
+                  <div style={{ fontSize: 24, fontWeight: 800, color: T1, margin: "6px 0" }}>{money(planAuto.asignacionC1Dia)} <span className="fx-mono" style={{ fontSize: 12, color: T3 }}>/ día</span></div>
+                  <div className="fx-mono" style={{ fontSize: 11, color: OK, marginBottom: 6 }}>CPL C1: {planAuto.cplC1 ? money(planAuto.cplC1) : "Sin datos aún (meta <= $18.000)"}</div>
+                  <div style={{ fontSize: 12.5, color: T2, lineHeight: 1.5 }}>{planAuto.accionC1}</div>
+                </div>
+                <div style={{ background: S2, border: "1px solid rgba(56,189,248,0.4)", borderRadius: 10, padding: "12px 14px" }}>
+                  <div className="fx-mono" style={{ fontSize: 11, color: "#38BDF8" }}>C2 TRÁFICO (VISITAS WEB LPV) · {planAuto.pctC2}%</div>
+                  <div style={{ fontSize: 24, fontWeight: 800, color: T1, margin: "6px 0" }}>{money(planAuto.asignacionC2Dia)} <span className="fx-mono" style={{ fontSize: 12, color: T3 }}>/ día</span></div>
+                  <div className="fx-mono" style={{ fontSize: 11, color: planAuto.ratioLpvC2 > 0 && planAuto.ratioLpvC2 < 70 ? GASTO : OK, marginBottom: 6 }}>
+                    Costo/LPV: {planAuto.costoLpvC2 ? money(planAuto.costoLpvC2) : "—"} · Ratio Clic→LPV: {planAuto.ratioLpvC2 ? planAuto.ratioLpvC2 + "%" : "— (meta >= 75%)"}
+                  </div>
+                  <div style={{ fontSize: 12.5, color: T2, lineHeight: 1.5 }}>{planAuto.accionC2}</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="fx-card" style={{ borderColor: "rgba(138,232,160,0.4)" }}>
+              <div className="fx-label" style={{ color: OK, marginBottom: 10 }}>Comparador en Vivo · Objetivos SMART ({budgetCfg.horizonteDias} días) vs. Métricas Reales del CRM</div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                {planAuto.comparativa.map((row) => (
+                  <div key={row.id} style={{ background: S2, border: "1px solid " + B2, borderRadius: 8, padding: "11px 13px" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 6 }}>
+                      <span style={{ fontSize: 14, fontWeight: 700, color: T1 }}>{row.nombre}</span>
+                      <span className="fx-pill" style={{ color: row.avance >= 80 ? "#000" : T1, background: row.avance >= 80 ? OK : "rgba(255,255,255,0.08)", fontWeight: 700 }}>
+                        {row.semaforo} · {row.unidad === "COP" ? money(row.real) + " / " + money(row.meta) : row.real + " / " + row.meta} ({row.avance}%)
+                      </span>
+                    </div>
+                    <div className="fx-bar" style={{ marginBottom: 6 }}>
+                      <div style={{ width: Math.min(100, row.avance) + "%", background: row.avance >= 80 ? OK : (row.avance >= 45 ? WARN : F) }} />
+                    </div>
+                    <div className="fx-mono" style={{ fontSize: 11, color: T3, marginBottom: 4 }}>Regla SMART: {row.regla}</div>
+                    <div style={{ fontSize: 12.5, color: T2 }}><b>Decisión recomendada:</b> {row.recomendacion}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             <div className="fx-card">
-              <div className="fx-label" style={{ marginBottom: 8 }}>Pauta acumulada · techo {money(TECHO)}</div>
+              <div className="fx-label" style={{ marginBottom: 8 }}>Pauta acumulada calendario · techo {money(TECHO)}</div>
               <div style={{ fontSize: 30, fontWeight: 800 }}>{money(gastado)} <span className="fx-mono" style={{ fontSize: 12, color: T3 }}>/ base {money(baseTotal)}</span></div>
               <div className="fx-bar" style={{ marginTop: 12 }}><div style={{ width: pct + "%", background: F }} /></div>
               <div className="fx-mono" style={{ fontSize: 11, color: T2, marginTop: 6 }}>{pct}% del techo · margen {money(TECHO - baseTotal)} para escalar</div>
@@ -1612,11 +2094,12 @@ export default function FuxiaTrafico() {
               </div>
             ))}
             <div className="fx-card" style={{ borderColor: "rgba(245,200,66,0.3)" }}>
-              <div className="fx-label" style={{ color: WARN, marginBottom: 8 }}>Check semanal</div>
-              <div className="fx-body">Lun: leads acumulados vs meta fase · Mié: CPL y calidad chats · Vie: calls y propuestas · Dom: informe + plan siguiente.</div>
+              <div className="fx-label" style={{ color: WARN, marginBottom: 8 }}>Check semanal de decisiones</div>
+              <div className="fx-body">Lun: revisar avance SMART vs real · Mié: auditar Ratio Clic→LPV (&gt;=75%, 0% Audience Network) y CPL · Vie: diagnósticos 2–3 p. m. y propuestas · Dom: registrar iteración en Control de Versiones.</div>
             </div>
           </div>
-        )}
+          );
+        })()}
       </div>
     </div>
   );
