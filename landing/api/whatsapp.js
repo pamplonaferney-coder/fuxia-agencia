@@ -51,7 +51,7 @@ const RESTRICTED_INPUT_PATTERNS = [
 const RESTRICTED_OUTPUT_PATTERNS = [
   /```/,
   /<\s*(script|html|body|div|iframe)\b/i,
-  /\b(function\s+\w+\s*\(|const\s+\w+\s*=|import\s+.+\s+from\s+|SELECT\s+.+\s+FROM\s+|def\s+\w+\s*\()/i,
+  /\b(function\s+\w+\s*\(|const\s+\w+\s*=|import\s+\S+\s+from\s+|SELECT\s+\S+\s+FROM\s+|def\s+\w+\s*\()/i,
   /\b(groq|pollinations|gpt-oss|system_prompt|api_key|access_token|vercel|supabase|script\.google\.com|AKfycb|pamplonaferney|ferney|pamplona|1063543846848888|300\s*537\s*0203)\b/i
 ];
 

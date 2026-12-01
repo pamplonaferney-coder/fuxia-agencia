@@ -1833,7 +1833,7 @@ src="https://www.facebook.com/tr?id=1632121441954497&ev=PageView&noscript=1"
       const waLink = document.getElementById('fuxia-bot-wa');
       if (!btn || !panel || !form) return;
       const history = [];
-      const sessionId = 'w_' + Math.random().toString(36).slice(2, 12);
+      const sessionId = (window.crypto && window.crypto.randomUUID) ? window.crypto.randomUUID() : ('w_' + Date.now());
       let busy = false;
 
       function toggleBot(open) {

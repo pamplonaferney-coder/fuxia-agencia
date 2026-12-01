@@ -88,9 +88,40 @@ function computeLocalFallbackSlots(nowMs = Date.now(), maxSlots = 4) {
   return slots;
 }
 
+function isValidEmailPart(str, allowPlus) {
+  if (!str || str.length > 64 || str.startsWith('.') || str.endsWith('.') || str.includes('..')) return false;
+  for (let i = 0; i < str.length; i++) {
+    const c = str.codePointAt(i);
+    const isAlphaNum = (c >= 48 && c <= 57) || (c >= 65 && c <= 90) || (c >= 97 && c <= 122);
+    const isExtra = c === 46 || c === 45 || c === 95 || (allowPlus && (c === 43 || c === 37));
+    if (!isAlphaNum && !isExtra) return false;
+  }
+  return true;
+}
+
+function trimOuterDots(str) {
+  let start = 0;
+  let end = str.length;
+  while (start < end && str[start] === '.') start++;
+  while (end > start && str[end - 1] === '.') end--;
+  return str.slice(start, end);
+}
+
 function extractEmail(text) {
-  const m = String(text || '').match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,12}/);
-  return m ? m[0].toLowerCase() : '';
+  const tokens = String(text || '').slice(0, 500).split(/[\s,;<>()"'[\]:]+/);
+  for (const raw of tokens) {
+    const clean = trimOuterDots(raw);
+    const at = clean.indexOf('@');
+    if (at <= 0 || at !== clean.lastIndexOf('@')) continue;
+    const local = clean.slice(0, at);
+    const domain = clean.slice(at + 1);
+    const dot = domain.lastIndexOf('.');
+    const tld = dot > 0 ? domain.slice(dot + 1) : '';
+    if (isValidEmailPart(local, true) && isValidEmailPart(domain, false) && tld.length >= 2 && tld.length <= 12) {
+      return clean.toLowerCase();
+    }
+  }
+  return '';
 }
 
 function isBookingIntent(text) {
